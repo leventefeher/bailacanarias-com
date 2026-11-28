@@ -928,6 +928,22 @@
       "status": "rejected",
       "reason": "Venezuelan cuatro musician based in Barcelona (bio); concert artist, not a dance organiser or venue",
       "checkedOn": "2026-11-27"
+    },
+    {
+      "handle": "adriics.93",
+      "seenOn": "dondebailoentenerife",
+      "firstSeen": "2026-11-28",
+      "status": "rejected",
+      "reason": "personal account: bachata dancer posting Jack & Jill / demo highlights (bio); not an organiser or venue",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "handle": "ggamzekls",
+      "seenOn": "golosinasessiontenerife",
+      "firstSeen": "2026-11-28",
+      "status": "rejected",
+      "reason": "personal account based in Barcelona (bio), guest dancer at Golosina Session; not an organiser or venue",
+      "checkedOn": "2026-11-28"
     }
   ],
   "secondarySources": [

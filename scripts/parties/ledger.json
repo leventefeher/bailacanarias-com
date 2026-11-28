@@ -1448,9 +1448,15 @@
           "weekday": "Monday",
           "postUrl": "https://www.instagram.com/tenerifelatinsocial/reel/DgC3B99NQc0/",
           "recordedOn": "2026-11-24"
+        },
+        {
+          "eventDate": "2026-11-30",
+          "weekday": "Monday",
+          "postUrl": "https://www.instagram.com/tenerifelatinsocial/reel/DgS3L4nR6mV/",
+          "recordedOn": "2026-11-28"
         }
       ],
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "status": "weekly",
       "weekday": "Monday"
     },
