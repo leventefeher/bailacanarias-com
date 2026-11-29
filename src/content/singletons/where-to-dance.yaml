@@ -59,69 +59,6 @@ parties:
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/DgIc6tJDbWW/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
-  - name: Bailongo's Social Practice
-    date: '2026-11-28'
-    location: Aqua Club Termal, Torviscas Alto
-    region: South
-    address: Calle Galicia 6
-    stylesEn: Salsa & Bachata
-    stylesEs: Salsa y Bachata
-    url: https://www.instagram.com/reel/Df5AEeRRU21/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Aqua%20Club%20Termal%2C%20Calle%20Galicia%206%2C%20Torviscas%20Alto%2C%20Tenerife
-  - name: Exotic SBK
-    date: '2026-11-28'
-    location: Bambú Lounge Bar, Santa Cruz
-    region: North
-    address: Calle Fernando Arozena Quintero 5
-    stylesEn: Salsa, Bachata & Kizomba
-    stylesEs: Salsa, Bachata y Kizomba
-    url: https://eventoenlista.com/index.php?q=inscripcion&evento=ca6c2ad1-d77c-11f1-887e-ac1f6bb3e906
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife
-  - name: Ruta Salsera
-    date: '2026-11-28'
-    location: Plaza Secundino Delgado, La Laguna
-    region: North
-    address: ""
-    stylesEn: Salsa, Bachata & Merengue
-    stylesEs: Salsa, Bachata y Merengue
-    url: https://www.instagram.com/bailesocialsbktenerife/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Plaza%20Secundino%20Delgado%2C%20La%20Laguna%2C%20Tenerife
-  - name: Ruta Salsera
-    date: '2026-11-28'
-    location: Plaza de Las Cuevecitas, Las Cuevecitas, Candelaria
-    region: Southeast
-    address: C. San Andrés 13
-    stylesEn: Salsa, Bachata & Merengue
-    stylesEs: Salsa, Bachata y Merengue
-    url: https://www.instagram.com/bailesocialsbktenerife/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Las%20Cuevecitas%2C%20C.%20San%20Andr%C3%A9s%2013%2C%20Las%20Cuevecitas%2C%20Candelaria%2C%20Tenerife
-  - name: Sabroso Latino
-    date: '2026-11-28'
-    location: Montaña Roja 2, Las Chafiras
-    region: South
-    address: Avd Daniel Feo 7
-    stylesEn: Salsa & Bachata
-    stylesEs: Salsa y Bachata
-    url: https://www.instagram.com/maxxsalsatenerife/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife
-  - name: Tardeo Bachatero
-    date: '2026-11-28'
-    location: B.Heaven, Barceló Santa Cruz Contemporáneo, Santa Cruz
-    region: North
-    address: ""
-    stylesEn: Bachata & Salsa
-    stylesEs: Bachata y Salsa
-    url: https://www.instagram.com/tardeobachatero/reel/Dfp6UVJIK7W/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=B.Heaven%2C%20Barcel%C3%B3%20Santa%20Cruz%20Contempor%C3%A1neo%2C%20Santa%20Cruz%2C%20Tenerife
-  - name: Tardeo Oasis
-    date: '2026-11-28'
-    location: Oasis de los Gigantes, Los Gigantes
-    region: West
-    address: ""
-    stylesEn: Salsa, Bachata & Kizomba
-    stylesEs: Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/dondebailoentenerife/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Oasis%20de%20los%20Gigantes%2C%20Los%20Gigantes%2C%20Tenerife
   - name: Bacanal Latinos
     date: '2026-12-05'
     location: Sala Montaña Roja, Las Chafiras
@@ -230,4 +167,4 @@ oneOffEvents:
     stylesEs: Salsa, Bachata, Kizomba y Zouk
     url: https://www.instagram.com/fieston_sbk_canarias/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Studio%2054%20Liceo%20Taoro%2C%20La%20Orotava%2C%20Tenerife
-lastModified: '2026-11-28T18:59:33.619Z'
+lastModified: '2026-11-29T11:13:38.697Z'
