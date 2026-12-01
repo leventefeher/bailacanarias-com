@@ -944,6 +944,30 @@
       "status": "rejected",
       "reason": "personal account based in Barcelona (bio), guest dancer at Golosina Session; not an organiser or venue",
       "checkedOn": "2026-11-28"
+    },
+    {
+      "handle": "otiliamihaizouk",
+      "seenOn": "zoukcanaryislands",
+      "firstSeen": "2026-12-01",
+      "status": "rejected",
+      "reason": "Brazilian Zouk instructors (Timisoara / Tenerife) per bio; instructor account, not an organiser or venue",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "handle": "dancestudio.synergy",
+      "seenOn": "zoukcanaryislands",
+      "firstSeen": "2026-12-01",
+      "status": "rejected",
+      "reason": "Synergy Dance Studio - bachata/bachazouk/zouk school (bio); dance studio, not an organiser or venue. Hosts zoukcanaryislands socials, which are already covered by that source",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "handle": "anastasialetaloficial",
+      "seenOn": "salvajelatejita",
+      "firstSeen": "2026-12-01",
+      "status": "rejected",
+      "reason": "personal artist/show account (bio); not a dance organiser or venue",
+      "checkedOn": "2026-12-01"
     }
   ],
   "secondarySources": [
