@@ -968,6 +968,14 @@
       "status": "rejected",
       "reason": "personal artist/show account (bio); not a dance organiser or venue",
       "checkedOn": "2026-12-01"
+    },
+    {
+      "handle": "juanjoymaria_oficial",
+      "seenOn": "embrujotenerife",
+      "firstSeen": "2026-12-02",
+      "status": "rejected",
+      "reason": "Sevilla-based international bachata instructor couple (bio: International Bachata Instructors, bookings); guest teachers, not a Tenerife organiser or venue",
+      "checkedOn": "2026-12-02"
     }
   ],
   "secondarySources": [

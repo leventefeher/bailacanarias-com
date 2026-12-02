@@ -30,7 +30,7 @@
       "stylesEn": "Salsa, Timba & Bachata",
       "stylesEs": "Salsa, Timba y Bachata",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/guaguancoevents_tnfe/p/DgIkFvFxG13/",
+      "url": "https://www.instagram.com/p/DgIkFvFxG13/",
       "firstSeen": "2026-09-21",
       "sightings": [
         {
@@ -624,7 +624,7 @@
       "stylesEn": "Bachata",
       "stylesEs": "Bachata",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/golosinasessiontenerife/p/DgIN0IEN62w/",
+      "url": "https://www.instagram.com/p/DgcV8VwNPTZ/",
       "firstSeen": "2026-09-23",
       "sightings": [
         {
@@ -662,11 +662,18 @@
           "weekday": "Thursday",
           "postUrl": "https://www.instagram.com/p/DgIN0IEN62w/",
           "recordedOn": "2026-11-25"
+        },
+        {
+          "eventDate": "2026-12-03",
+          "weekday": "Thursday",
+          "postUrl": "https://www.instagram.com/p/DgcV8VwNPTZ/",
+          "recordedOn": "2026-12-02"
         }
       ],
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-03",
       "status": "weekly",
-      "weekday": "Thursday"
+      "weekday": "Thursday",
+      "declaredRecurring": true
     },
     "lasalsera|salajuanitocopas": {
       "name": "La Salsera",
@@ -677,7 +684,7 @@
       "stylesEn": "Salsa",
       "stylesEs": "Salsa",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/sbkcanary/p/Df5H20NMqmQ/",
+      "url": "https://www.instagram.com/p/Df5EPiAASYS/",
       "firstSeen": "2026-09-23",
       "sightings": [
         {
@@ -787,7 +794,7 @@
       "stylesEn": "Salsa, Bachata & Reggaeton",
       "stylesEs": "Salsa, Bachata y Reggaeton",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/bailesocialsbktenerife/",
+      "url": "https://www.instagram.com/fuegopegao/",
       "firstSeen": "2026-09-24",
       "sightings": [
         {
@@ -837,9 +844,15 @@
           "weekday": "Wednesday",
           "postUrl": "https://www.instagram.com/stories/fuegopegao/4036701749875629089/",
           "recordedOn": "2026-11-24"
+        },
+        {
+          "eventDate": "2026-12-02",
+          "weekday": "Wednesday",
+          "postUrl": "https://www.instagram.com/stories/tenerifelatinsocial/4043201176684445921/",
+          "recordedOn": "2026-12-02"
         }
       ],
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-12-02",
       "status": "weekly",
       "weekday": "Wednesday"
     },
@@ -852,7 +865,7 @@
       "stylesEn": "Salsa, Bachata & Kizomba",
       "stylesEs": "Salsa, Bachata y Kizomba",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/guinda_chillout/reel/DgUqz-uIKaK/",
+      "url": "https://www.instagram.com/reel/DgAc1gxIuQp/",
       "firstSeen": "2026-09-25",
       "sightings": [
         {
@@ -1274,7 +1287,7 @@
       "stylesEn": "Salsa, Bachata & Kizomba",
       "stylesEs": "Salsa, Bachata y Kizomba",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/bailesocialsbktenerife/",
+      "url": "https://eventoenlista.com/index.php",
       "firstSeen": "2026-09-30",
       "sightings": [
         {
@@ -1330,9 +1343,15 @@
           "weekday": "Sunday",
           "postUrl": "https://www.instagram.com/p/DgIc6tJDbWW/",
           "recordedOn": "2026-11-25"
+        },
+        {
+          "eventDate": "2026-12-06",
+          "weekday": "Sunday",
+          "postUrl": "https://www.instagram.com/p/DgapaWUDX6q/",
+          "recordedOn": "2026-12-02"
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-06",
       "status": "weekly",
       "weekday": "Sunday",
       "declaredRecurring": true
@@ -1872,7 +1891,7 @@
       "stylesEn": "Salsa, Bachata & Kizomba",
       "stylesEs": "Salsa, Bachata y Kizomba",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/bailesocialsbktenerife/",
+      "url": "https://www.instagram.com/p/DgaW-EvNt0g/",
       "firstSeen": "2026-10-19",
       "sightings": [
         {
@@ -1907,7 +1926,7 @@
       "stylesEn": "Salsa, Bachata & Kizomba",
       "stylesEs": "Salsa, Bachata y Kizomba",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/sbkcanary/reel/De2LDAJsGu4/",
+      "url": "https://www.instagram.com/sbkcanary/",
       "firstSeen": "2026-10-25",
       "sightings": [
         {
@@ -1915,10 +1934,16 @@
           "weekday": "Saturday",
           "postUrl": "https://www.instagram.com/sbkcanary/reel/De2LDAJsGu4/",
           "recordedOn": "2026-10-25"
+        },
+        {
+          "eventDate": "2026-12-05",
+          "weekday": "Saturday",
+          "postUrl": "https://www.instagram.com/stories/sbkcanary/",
+          "recordedOn": "2026-12-02"
         }
       ],
-      "lastSeen": "2026-11-07",
-      "status": "past",
+      "lastSeen": "2026-12-05",
+      "status": "upcoming",
       "weekday": null
     },
     "fiestafindeano|salabalibambuloungebar": {
@@ -1930,7 +1955,7 @@
       "stylesEn": "Merengue, Salsa, Bachata & Kizomba",
       "stylesEs": "Merengue, Salsa, Bachata y Kizomba",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/latin_events_tenerife/p/DgInHpctMqg/",
+      "url": "https://www.instagram.com/p/DgInHpctMqg/",
       "firstSeen": "2026-10-26",
       "sightings": [
         {
@@ -2369,6 +2394,53 @@
         }
       ],
       "lastSeen": "2026-12-19",
+      "status": "upcoming",
+      "weekday": null
+    },
+    "miercolessbk|salagoiter": {
+      "name": "Miércoles SBK",
+      "venue": "Sala Goiter",
+      "area": "El Médano",
+      "region": "South",
+      "address": "Avda. José Miguel Galván Bello, Edificio Magallanes 6, Local 9",
+      "stylesEn": "SBK",
+      "stylesEs": "SBK",
+      "mapsUrl": "",
+      "url": "https://www.instagram.com/reel/DgZreBFRS8W/",
+      "firstSeen": "2026-12-02",
+      "sightings": [
+        {
+          "eventDate": "2026-12-02",
+          "weekday": "Wednesday",
+          "postUrl": "https://www.instagram.com/reel/DgZreBFRS8W/",
+          "recordedOn": "2026-12-02"
+        }
+      ],
+      "declaredRecurring": true,
+      "lastSeen": "2026-12-02",
+      "status": "weekly",
+      "weekday": "Wednesday"
+    },
+    "kimbarasbklatin|montanaroja2": {
+      "name": "Kimbara SBK Latin",
+      "venue": "Montaña Roja 2",
+      "area": "Las Chafiras",
+      "region": "South",
+      "address": "",
+      "stylesEn": "Salsa, Bachata & Kizomba",
+      "stylesEs": "Salsa, Bachata y Kizomba",
+      "mapsUrl": "",
+      "url": "https://www.instagram.com/sbkcanary/",
+      "firstSeen": "2026-12-02",
+      "sightings": [
+        {
+          "eventDate": "2027-01-09",
+          "weekday": "Saturday",
+          "postUrl": "https://www.instagram.com/stories/sbkcanary/4042642967108217762/",
+          "recordedOn": "2026-12-02"
+        }
+      ],
+      "lastSeen": "2027-01-09",
       "status": "upcoming",
       "weekday": null
     }

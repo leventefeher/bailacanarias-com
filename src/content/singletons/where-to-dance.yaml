@@ -21,13 +21,15 @@ parties:
     eventsRaw: |-
       Bachatón | La Movie Social Club, Santa Cruz | Bachata | Bachata | https://www.instagram.com/p/DgXKgBHR8EJ/ | https://www.google.com/maps/search/?api=1&query=La%20Movie%20Social%20Club%2C%20Paseo%20Milicias%20de%20Garachico%201%2C%20Santa%20Cruz%2C%20Tenerife | North
 
-      Papacito | Wild Tenerife, Los Cristianos | Salsa, Bachata & Reggaeton | Salsa, Bachata y Reggaeton | https://www.instagram.com/bailesocialsbktenerife/ | https://www.google.com/maps/search/?api=1&query=Wild%20Tenerife%2C%20CC%20San%20Telmo%2C%20Av.%20La%20Habana%2011%2C%20Los%20Cristianos%2C%20Tenerife | South
+      Papacito | Wild Tenerife, Los Cristianos | Salsa, Bachata & Reggaeton | Salsa, Bachata y Reggaeton | https://www.instagram.com/fuegopegao/ | https://www.google.com/maps/search/?api=1&query=Wild%20Tenerife%2C%20CC%20San%20Telmo%2C%20Av.%20La%20Habana%2011%2C%20Los%20Cristianos%2C%20Tenerife | South
+
+      Miércoles SBK | Sala Goiter, El Médano | SBK | SBK | https://www.instagram.com/reel/DgZreBFRS8W/ | https://www.google.com/maps/search/?api=1&query=Sala%20Goiter%2C%20Avda.%20Jos%C3%A9%20Miguel%20Galv%C3%A1n%20Bello%2C%20Edificio%20Magallanes%206%2C%20Local%209%2C%20El%20M%C3%A9dano%2C%20Tenerife | South
   - dayEn: Thursday
     dayEs: Jueves
     dayNoteEn: Check Instagram for Thursday events.
     dayNoteEs: Consulta Instagram para eventos del jueves.
     eventsRaw: |-
-      Golosina Session | Camerino 74, Santa Cruz | Bachata | Bachata | https://www.instagram.com/p/DgIN0IEN62w/ | https://www.google.com/maps/search/?api=1&query=Camerino%2074%2C%20Calle%20Antonio%20Dom%C3%ADnguez%20Alfonso%2028%2C%20Santa%20Cruz%2C%20Tenerife | North
+      Golosina Session | Camerino 74, Santa Cruz | Bachata | Bachata | https://www.instagram.com/p/DgcV8VwNPTZ/ | https://www.google.com/maps/search/?api=1&query=Camerino%2074%2C%20Calle%20Antonio%20Dom%C3%ADnguez%20Alfonso%2028%2C%20Santa%20Cruz%2C%20Tenerife | North
 
       Aventura Latina | La Central Discoteca, Playa de las Américas | Salsa, Bachata & Latin | Salsa, Bachata y Latino | https://www.instagram.com/fuegopegao/ | https://www.google.com/maps/search/?api=1&query=La%20Central%20Discoteca%2C%20P.%20Verode%2C%2038660%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife | South
 
@@ -57,7 +59,7 @@ parties:
     eventsRaw: |-
       Social 100% Zouk | Santa Cruz | Zouk | Zouk | https://www.instagram.com/zoukcanaryislands/p/Df5tqtQsWsz/ | https://www.google.com/maps/search/?api=1&query=Av.%20de%20las%20Hesp%C3%A9rides%2060%2C%20Santa%20Cruz%2C%20Tenerife | North
 
-      Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/DgIc6tJDbWW/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
+      Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/DgapaWUDX6q/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
   - name: Bacanal Latinos
     date: '2026-12-05'
@@ -66,7 +68,7 @@ oneOffEvents:
     address: Avenida Daniel Feo 9
     stylesEn: Salsa, Bachata & Kizomba
     stylesEs: Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/bailesocialsbktenerife/
+    url: https://www.instagram.com/p/DgaW-EvNt0g/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Monta%C3%B1a%20Roja%2C%20Avenida%20Daniel%20Feo%209%2C%20Las%20Chafiras%2C%20Tenerife
   - name: La Salsera
     date: '2026-12-05'
@@ -75,8 +77,17 @@ oneOffEvents:
     address: Ctra. La Esperanza, km 2
     stylesEn: Salsa
     stylesEs: Salsa
-    url: https://www.instagram.com/sbkcanary/p/Df5H20NMqmQ/
+    url: https://www.instagram.com/p/Df5EPiAASYS/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife
+  - name: Tardeo SBK
+    date: '2026-12-05'
+    location: Mikasa Surf Camp, San Eugenio Alto
+    region: South
+    address: Av. Austria 44
+    stylesEn: Salsa, Bachata & Kizomba
+    stylesEs: Salsa, Bachata y Kizomba
+    url: https://www.instagram.com/sbkcanary/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Mikasa%20Surf%20Camp%2C%20Av.%20Austria%2044%2C%20San%20Eugenio%20Alto%2C%20Tenerife
   - name: Sunday Party
     date: '2026-12-06'
     location: La Guinda Chill Out, Puerto de la Cruz
@@ -138,7 +149,7 @@ oneOffEvents:
     address: Calle Fernando Arozena Quintero 5
     stylesEn: Merengue, Salsa, Bachata & Kizomba
     stylesEs: Merengue, Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/latin_events_tenerife/p/DgInHpctMqg/
+    url: https://www.instagram.com/p/DgInHpctMqg/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Bali%2C%20Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife
   - name: Fin de Año La Gran Fiesta Latina
     date: '2026-12-31'
@@ -167,4 +178,13 @@ oneOffEvents:
     stylesEs: Salsa, Bachata y Kizomba
     url: https://www.instagram.com/p/DgXqTdjjTEi/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Studio%2054%20Liceo%20Taoro%2C%20La%20Orotava%2C%20Tenerife
-lastModified: '2026-12-01T09:14:48.554Z'
+  - name: Kimbara SBK Latin
+    date: '2027-01-09'
+    location: Montaña Roja 2, Las Chafiras
+    region: South
+    address: ""
+    stylesEn: Salsa, Bachata & Kizomba
+    stylesEs: Salsa, Bachata y Kizomba
+    url: https://www.instagram.com/sbkcanary/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Las%20Chafiras%2C%20Tenerife
+lastModified: '2026-12-02T12:48:39.616Z'
