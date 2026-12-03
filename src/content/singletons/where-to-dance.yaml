@@ -35,7 +35,7 @@ parties:
 
       Jueves Latinos | La Guinda Chill Out, Puerto de la Cruz | Salsa, Bachata & Reggaeton | Salsa, Bachata y Reggaeton | https://www.instagram.com/guinda_chillout/reel/DfZJsN4oBmG/ | https://www.google.com/maps/search/?api=1&query=La%20Guinda%20Chill%20Out%2C%20Calle%20Acevi%C3%B1o%2021%2C%20Puerto%20de%20la%20Cruz%2C%20Tenerife | North
 
-      Ritmo | Tramps, Playa de las Américas | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/bailesocialsbktenerife/ | https://www.google.com/maps/search/?api=1&query=Tramps%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife | South
+      Ritmo | Tramps, Playa de las Américas | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/fuegopegao/ | https://www.google.com/maps/search/?api=1&query=Tramps%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife | South
   - dayEn: Friday
     dayEs: Viernes
     eventsRaw: |-
@@ -43,11 +43,9 @@ parties:
 
       DJ Kiko | La Guinda Chill Out, Puerto de la Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/guinda_chillout/reel/DgAc1gxIuQp/ | https://www.google.com/maps/search/?api=1&query=La%20Guinda%20Chill%20Out%2C%20Calle%20Acevi%C3%B1o%2021%2C%20Puerto%20de%20la%20Cruz%2C%20Tenerife | North
 
-      Fiesta Latina | Xanadú Restaurante, Guargacho | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/richydj_/p/DfDs1HdM-KO/ | https://www.google.com/maps/search/?api=1&query=Xanad%C3%BA%20Restaurante%2C%20Guargacho%2C%20Tenerife | South
-
       Guachin Salsa | Restaurante La Carreta del Carretón, Arafo | Salsa, Bachata & Merengue | Salsa, Bachata y Merengue | https://www.facebook.com/photo/?fbid=10240264734568814 | https://www.google.com/maps/search/?api=1&query=Restaurante%20La%20Carreta%20del%20Carret%C3%B3n%2C%20C.%20El%20Carret%C3%B3n%204-7%2C%20Arafo%2C%20Tenerife | Southeast
 
-      Fusión Latina | Montaña Roja 2, Las Chafiras | Salsa & Bachata | Salsa y Bachata | https://www.facebook.com/photo/?fbid=10246945380316357 | https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife | South
+      Fusión Latina | Montaña Roja 2, Las Chafiras | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/sbkcanary/p/Dgc3WDjNmzM/ | https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife | South
 
       Bailongos Social | Palapa Beach Club, Playa de las Américas | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/maxxsalsatenerife/ | https://www.google.com/maps/search/?api=1&query=Palapa%20Beach%20Club%2C%20Playa%20del%20Camis%C3%B3n%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife | South
   - dayEn: Saturday
@@ -61,6 +59,15 @@ parties:
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/DgapaWUDX6q/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
+  - name: Fiesta Latina
+    date: '2026-12-04'
+    location: Xanadú Restaurante, Guargacho
+    region: South
+    address: ""
+    stylesEn: Salsa, Bachata & Kizomba
+    stylesEs: Salsa, Bachata y Kizomba
+    url: https://www.instagram.com/dondebailoentenerife/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Xanad%C3%BA%20Restaurante%2C%20Guargacho%2C%20Tenerife
   - name: Bacanal Latinos
     date: '2026-12-05'
     location: Sala Montaña Roja, Las Chafiras
@@ -79,6 +86,15 @@ oneOffEvents:
     stylesEs: Salsa
     url: https://www.instagram.com/p/Df5EPiAASYS/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife
+  - name: Música y Animaciones con Pierre
+    date: '2026-12-05'
+    location: Hard Rock Cafe Tenerife, Playa de las Américas
+    region: South
+    address: ""
+    stylesEn: Salsa, Bachata & Kizomba
+    stylesEs: Salsa, Bachata y Kizomba
+    url: https://www.instagram.com/dondebailoentenerife/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Hard%20Rock%20Cafe%20Tenerife%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife
   - name: Tardeo SBK
     date: '2026-12-05'
     location: Mikasa Surf Camp, San Eugenio Alto
@@ -104,7 +120,7 @@ oneOffEvents:
     address: ""
     stylesEn: Salsa, Bachata & Kizomba
     stylesEs: Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/p/DgXqTdjjTEi/
+    url: https://www.instagram.com/ensalitre_/p/DgdK7AJEV13/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Studio%2054%20Liceo%20Taoro%2C%20La%20Orotava%2C%20Tenerife
   - name: Guajira Latino
     date: '2026-12-12'
@@ -158,7 +174,7 @@ oneOffEvents:
     address: Avd Daniel Feo 7
     stylesEn: Salsa, Bachata & Merengue
     stylesEs: Salsa, Bachata y Merengue
-    url: https://www.instagram.com/tenerifelatinsocial/
+    url: https://www.instagram.com/sbkcanary/p/Dgc3DItN2tQ/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife
   - name: Rumbatón Fin de Año
     date: '2026-12-31'
@@ -176,7 +192,7 @@ oneOffEvents:
     address: ""
     stylesEn: Salsa, Bachata & Kizomba
     stylesEs: Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/p/DgXqTdjjTEi/
+    url: https://www.instagram.com/ensalitre_/p/DgdK7AJEV13/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Studio%2054%20Liceo%20Taoro%2C%20La%20Orotava%2C%20Tenerife
   - name: Kimbara SBK Latin
     date: '2027-01-09'
@@ -185,6 +201,6 @@ oneOffEvents:
     address: ""
     stylesEn: Salsa, Bachata & Kizomba
     stylesEs: Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/sbkcanary/
+    url: https://www.instagram.com/sbkcanary/p/Dgc3ZyNNYEN/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Las%20Chafiras%2C%20Tenerife
-lastModified: '2026-12-02T12:48:39.616Z'
+lastModified: '2026-12-03T11:09:20.396Z'
