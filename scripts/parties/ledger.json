@@ -213,7 +213,7 @@
       "stylesEn": "Zouk",
       "stylesEs": "Zouk",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/zoukcanaryislands/p/Df5tqtQsWsz/",
+      "url": "https://www.instagram.com/zoukcanaryislands/p/DgfRuR0sx3m/",
       "firstSeen": "2026-09-22",
       "sightings": [
         {
@@ -251,9 +251,15 @@
           "weekday": "Sunday",
           "postUrl": "https://www.instagram.com/zoukcanaryislands/p/Df5tqtQsWsz/",
           "recordedOn": "2026-11-19"
+        },
+        {
+          "eventDate": "2026-12-06",
+          "weekday": "Sunday",
+          "postUrl": "https://www.instagram.com/zoukcanaryislands/p/DgfRuR0sx3m/",
+          "recordedOn": "2026-12-04"
         }
       ],
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-12-06",
       "status": "weekly",
       "weekday": "Sunday",
       "declaredRecurring": true,
@@ -1105,7 +1111,7 @@
         }
       ],
       "lastSeen": "2026-10-29",
-      "status": "weekly",
+      "status": "dormant",
       "weekday": "Thursday"
     },
     "coqueteo|wildtenerife": {
@@ -1990,7 +1996,7 @@
       "stylesEn": "Salsa & Bachata",
       "stylesEs": "Salsa y Bachata",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/maxxsalsatenerife/",
+      "url": "https://www.instagram.com/maxxsalsatenerife/p/DghYi1mlR0I/",
       "firstSeen": "2026-10-30",
       "sightings": [
         {
@@ -2016,9 +2022,15 @@
           "weekday": "Friday",
           "postUrl": "https://www.instagram.com/stories/dondebailoentenerife/",
           "recordedOn": "2026-11-25"
+        },
+        {
+          "eventDate": "2026-12-04",
+          "weekday": "Friday",
+          "postUrl": "https://www.instagram.com/maxxsalsatenerife/p/DghYi1mlR0I/",
+          "recordedOn": "2026-12-04"
         }
       ],
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-04",
       "status": "weekly",
       "weekday": "Friday",
       "declaredRecurring": true
@@ -2183,7 +2195,7 @@
       "name": "Super Tardeo de Navidad",
       "venue": "",
       "area": "Playa Paraíso",
-      "region": "",
+      "region": "South",
       "address": "",
       "stylesEn": "",
       "stylesEs": "",

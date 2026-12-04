@@ -31,8 +31,6 @@ parties:
     eventsRaw: |-
       Golosina Session | Camerino 74, Santa Cruz | Bachata | Bachata | https://www.instagram.com/p/DgcV8VwNPTZ/ | https://www.google.com/maps/search/?api=1&query=Camerino%2074%2C%20Calle%20Antonio%20Dom%C3%ADnguez%20Alfonso%2028%2C%20Santa%20Cruz%2C%20Tenerife | North
 
-      Aventura Latina | La Central Discoteca, Playa de las Américas | Salsa, Bachata & Latin | Salsa, Bachata y Latino | https://www.instagram.com/fuegopegao/ | https://www.google.com/maps/search/?api=1&query=La%20Central%20Discoteca%2C%20P.%20Verode%2C%2038660%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife | South
-
       Jueves Latinos | La Guinda Chill Out, Puerto de la Cruz | Salsa, Bachata & Reggaeton | Salsa, Bachata y Reggaeton | https://www.instagram.com/guinda_chillout/reel/DfZJsN4oBmG/ | https://www.google.com/maps/search/?api=1&query=La%20Guinda%20Chill%20Out%2C%20Calle%20Acevi%C3%B1o%2021%2C%20Puerto%20de%20la%20Cruz%2C%20Tenerife | North
 
       Ritmo | Tramps, Playa de las Américas | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/fuegopegao/ | https://www.google.com/maps/search/?api=1&query=Tramps%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife | South
@@ -47,7 +45,7 @@ parties:
 
       Fusión Latina | Montaña Roja 2, Las Chafiras | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/sbkcanary/p/Dgc3WDjNmzM/ | https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife | South
 
-      Bailongos Social | Palapa Beach Club, Playa de las Américas | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/maxxsalsatenerife/ | https://www.google.com/maps/search/?api=1&query=Palapa%20Beach%20Club%2C%20Playa%20del%20Camis%C3%B3n%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife | South
+      Bailongos Social | Palapa Beach Club, Playa de las Américas | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/maxxsalsatenerife/p/DghYi1mlR0I/ | https://www.google.com/maps/search/?api=1&query=Palapa%20Beach%20Club%2C%20Playa%20del%20Camis%C3%B3n%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife | South
   - dayEn: Saturday
     dayEs: Sábado
     dayNoteEn: Check Instagram for Saturday events.
@@ -55,7 +53,7 @@ parties:
   - dayEn: Sunday
     dayEs: Domingo
     eventsRaw: |-
-      Social 100% Zouk | Santa Cruz | Zouk | Zouk | https://www.instagram.com/zoukcanaryislands/p/Df5tqtQsWsz/ | https://www.google.com/maps/search/?api=1&query=Av.%20de%20las%20Hesp%C3%A9rides%2060%2C%20Santa%20Cruz%2C%20Tenerife | North
+      Social 100% Zouk | Santa Cruz | Zouk | Zouk | https://www.instagram.com/zoukcanaryislands/p/DgfRuR0sx3m/ | https://www.google.com/maps/search/?api=1&query=Av.%20de%20las%20Hesp%C3%A9rides%2060%2C%20Santa%20Cruz%2C%20Tenerife | North
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/DgapaWUDX6q/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
@@ -134,7 +132,7 @@ oneOffEvents:
   - name: Super Tardeo de Navidad
     date: '2026-12-13'
     location: Playa Paraíso
-    region: ""
+    region: South
     address: ""
     stylesEn: ""
     stylesEs: ""
@@ -203,4 +201,4 @@ oneOffEvents:
     stylesEs: Salsa, Bachata y Kizomba
     url: https://www.instagram.com/sbkcanary/p/Dgc3ZyNNYEN/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Las%20Chafiras%2C%20Tenerife
-lastModified: '2026-12-03T11:09:20.396Z'
+lastModified: '2026-12-04T10:59:16.575Z'
