@@ -101,13 +101,21 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,500;6..12,600;6..12,700&display=swap" rel="stylesheet" />
 
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TLV9HG7E2N" is:inline></script>
-    <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-TLV9HG7E2N');
+    <!-- Google Analytics: only on the live domain, never for Claude's in-app browser or automated browsers -->
+    <script is:inline define:vars={{ GA_ID: 'G-TLV9HG7E2N' }}>
+      (function () {
+        var live = ['www.bailacanarias.com', 'bailacanarias.com'].indexOf(location.hostname) !== -1;
+        var bot = navigator.webdriver || /\bClaude\/|HeadlessChrome/.test(navigator.userAgent);
+        if (!live || bot) return;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', GA_ID, {});
+      })();
     </script>
   </head>
   <body>
