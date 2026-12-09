@@ -990,6 +990,13 @@
       "firstSeen": "2026-12-04",
       "status": "rejected",
       "reason": "Dance couple / instructors (Bachata Beat by Miriam & Nacho), not an event organiser or venue"
+    },
+    {
+      "handle": "nikaveka",
+      "seenOn": "ensalitre_",
+      "firstSeen": "2026-12-09",
+      "status": "rejected",
+      "reason": "checked 2026-12-09: bio \"Dancer - Bailarina y coreógrafa profesional\"; personal dancer/choreographer account, not an organiser or venue"
     }
   ],
   "secondarySources": [
