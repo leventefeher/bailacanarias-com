@@ -886,9 +886,15 @@
           "weekday": "Wednesday",
           "postUrl": "https://www.instagram.com/stories/fuegopegao/",
           "recordedOn": "2026-12-09"
+        },
+        {
+          "eventDate": "2026-12-16",
+          "weekday": "Wednesday",
+          "postUrl": "https://www.instagram.com/stories/guaguancoevents_tnfe/4048921420020068770/",
+          "recordedOn": "2026-12-10"
         }
       ],
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-16",
       "status": "weekly",
       "weekday": "Wednesday"
     },
@@ -981,9 +987,15 @@
           "weekday": "Saturday",
           "postUrl": "https://www.instagram.com/guinda_chillout/reel/DgAc1gxIuQp/",
           "recordedOn": "2026-11-22"
+        },
+        {
+          "eventDate": "2026-12-13",
+          "weekday": "Sunday",
+          "postUrl": "https://www.instagram.com/guinda_chillout/reel/DgvrlRnoYhr/",
+          "recordedOn": "2026-12-10"
         }
       ],
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-13",
       "status": "weekly",
       "weekday": "Friday"
     },
@@ -1285,11 +1297,17 @@
           "weekday": "Friday",
           "postUrl": "https://www.instagram.com/stories/dondebailoentenerife/4043535962681871845/",
           "recordedOn": "2026-12-03"
+        },
+        {
+          "eventDate": "2026-12-11",
+          "weekday": "Friday",
+          "postUrl": "https://www.instagram.com/stories/bailesocialsbktenerife/4048947739501928420/",
+          "recordedOn": "2026-12-10"
         }
       ],
-      "lastSeen": "2026-12-04",
-      "status": "past",
-      "weekday": null
+      "lastSeen": "2026-12-11",
+      "status": "weekly",
+      "weekday": "Friday"
     },
     "embrujo|": {
       "name": "Embrujo",
@@ -1465,12 +1483,12 @@
     "tenerifelatinsocial|": {
       "name": "Tenerife Latin Social",
       "venue": "",
-      "area": "Plaza Roja, El Médano",
+      "area": "Parque del Galeón, Adeje",
       "region": "South",
       "address": "",
       "stylesEn": "Salsa & Bachata",
       "stylesEs": "Salsa y Bachata",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Plaza%20Roja%2C%20El%20M%C3%A9dano%2C%20Tenerife",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Parque%20del%20Gale%C3%B3n%2C%20Adeje%2C%20Tenerife",
       "url": "https://www.instagram.com/tenerifelatinsocial/reel/DgC3B99NQc0/",
       "firstSeen": "2026-10-06",
       "sightings": [
@@ -1539,9 +1557,15 @@
           "weekday": "Monday",
           "postUrl": "https://www.instagram.com/tenerifelatinsocial/reel/DgS3L4nR6mV/",
           "recordedOn": "2026-11-28"
+        },
+        {
+          "eventDate": "2026-12-07",
+          "weekday": "Monday",
+          "postUrl": "https://www.instagram.com/tenerifelatinsocial/reel/DgnGcQGtewT/",
+          "recordedOn": "2026-12-10"
         }
       ],
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-07",
       "status": "weekly",
       "weekday": "Monday"
     },
@@ -1622,11 +1646,17 @@
           "weekday": "Friday",
           "postUrl": "https://www.facebook.com/photo/?fbid=10240264734568814",
           "recordedOn": "2026-11-25"
+        },
+        {
+          "eventDate": "2026-12-11",
+          "weekday": "Friday",
+          "postUrl": "https://www.instagram.com/stories/bailesocialsbktenerife/4048949358050371503/",
+          "recordedOn": "2026-12-10"
         }
       ],
-      "lastSeen": "2026-11-27",
-      "status": "weekly",
-      "weekday": "Friday"
+      "lastSeen": "2026-12-11",
+      "status": "upcoming",
+      "weekday": null
     },
     "kizevolution|salajuanitocopas": {
       "name": "Kiz Evolution",
@@ -1710,9 +1740,15 @@
           "weekday": "Friday",
           "postUrl": "https://www.instagram.com/sbkcanary/p/Dgc3WDjNmzM/",
           "recordedOn": "2026-12-03"
+        },
+        {
+          "eventDate": "2026-12-11",
+          "weekday": "Friday",
+          "postUrl": "https://www.instagram.com/stories/sbkcanary/4048446809698278404/",
+          "recordedOn": "2026-12-10"
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-11",
       "declaredRecurring": true,
       "status": "weekly",
       "weekday": "Friday"
@@ -2612,6 +2648,29 @@
         }
       ],
       "lastSeen": "2027-01-16",
+      "status": "upcoming",
+      "weekday": null
+    },
+    "encuentrolatino|tenerifegastronavidadmarket": {
+      "name": "Encuentro Latino",
+      "venue": "Tenerife GastroNavidad Market",
+      "area": "Santa Cruz",
+      "region": "North",
+      "address": "Plaza de España",
+      "stylesEn": "Bachata & Latin",
+      "stylesEs": "Bachata y latino",
+      "mapsUrl": "",
+      "url": "https://www.instagram.com/guaguancoevents_tnfe/",
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "eventDate": "2026-12-14",
+          "weekday": "Monday",
+          "postUrl": "https://www.instagram.com/stories/guaguancoevents_tnfe/4048605654662198102/",
+          "recordedOn": "2026-12-10"
+        }
+      ],
+      "lastSeen": "2026-12-14",
       "status": "upcoming",
       "weekday": null
     }

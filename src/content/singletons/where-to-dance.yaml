@@ -15,7 +15,7 @@ parties:
     eventsRaw: |-
       Martes Salvajes | Salvaje La Tejita, El Médano | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/dr.love_kizombadj/ | https://www.google.com/maps/search/?api=1&query=Salvaje%20La%20Tejita%2C%20Street%20Market%20La%20Tejita%2C%20C.%20Hern%C3%A1n%20Cort%C3%A9s%2029%2C%20El%20M%C3%A9dano%2C%20Tenerife | South
 
-      Tenerife Latin Social | Plaza Roja, El Médano | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/tenerifelatinsocial/reel/DgS3L4nR6mV/ | https://www.google.com/maps/search/?api=1&query=Plaza%20Roja%2C%20El%20M%C3%A9dano%2C%20Tenerife | South
+      Tenerife Latin Social | Parque del Galeón, Adeje | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/tenerifelatinsocial/reel/DgnGcQGtewT/ | https://www.google.com/maps/search/?api=1&query=Parque%20del%20Gale%C3%B3n%2C%20Adeje%2C%20Tenerife | South
   - dayEn: Wednesday
     dayEs: Miércoles
     eventsRaw: |-
@@ -39,9 +39,9 @@ parties:
     eventsRaw: |-
       Rumbatón | Sala Juanito + Copas, La Laguna | Salsa, Bachata & Merengue | Salsa, Bachata y Merengue | https://www.instagram.com/p/DgqmF0JImWo/ | https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife | North
 
-      DJ Kiko | La Guinda Chill Out, Puerto de la Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/guinda_chillout/reel/DgAc1gxIuQp/ | https://www.google.com/maps/search/?api=1&query=La%20Guinda%20Chill%20Out%2C%20Calle%20Acevi%C3%B1o%2021%2C%20Puerto%20de%20la%20Cruz%2C%20Tenerife | North
+      DJ Kiko | La Guinda Chill Out, Puerto de la Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/guinda_chillout/reel/DgvrlRnoYhr/ | https://www.google.com/maps/search/?api=1&query=La%20Guinda%20Chill%20Out%2C%20Calle%20Acevi%C3%B1o%2021%2C%20Puerto%20de%20la%20Cruz%2C%20Tenerife | North
 
-      Guachin Salsa | Restaurante La Carreta del Carretón, Arafo | Salsa, Bachata & Merengue | Salsa, Bachata y Merengue | https://www.facebook.com/photo/?fbid=10240264734568814 | https://www.google.com/maps/search/?api=1&query=Restaurante%20La%20Carreta%20del%20Carret%C3%B3n%2C%20C.%20El%20Carret%C3%B3n%204-7%2C%20Arafo%2C%20Tenerife | Southeast
+      Fiesta Latina | Xanadú Restaurante, Guargacho | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/dondebailoentenerife/ | https://www.google.com/maps/search/?api=1&query=Xanad%C3%BA%20Restaurante%2C%20Guargacho%2C%20Tenerife | South
 
       Fusión Latina | Montaña Roja 2, Las Chafiras | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/sbkcanary/p/Dgc3WDjNmzM/ | https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife | South
 
@@ -57,6 +57,15 @@ parties:
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/DgschgIjU3W/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
+  - name: Guachin Salsa
+    date: '2026-12-11'
+    location: Restaurante La Carreta del Carretón, Arafo
+    region: Southeast
+    address: C. El Carretón 4-7
+    stylesEn: Salsa, Bachata & Merengue
+    stylesEs: Salsa, Bachata y Merengue
+    url: https://www.facebook.com/photo/?fbid=10240264734568814
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Restaurante%20La%20Carreta%20del%20Carret%C3%B3n%2C%20C.%20El%20Carret%C3%B3n%204-7%2C%20Arafo%2C%20Tenerife
   - name: Bacanal
     date: '2026-12-12'
     location: Sala Juanito + Copas, La Laguna
@@ -93,6 +102,15 @@ oneOffEvents:
     stylesEs: Salsa, Bachata y Rueda Cubana
     url: https://www.instagram.com/p/DgqIDQYlVGC/
     mapsUrl: ""
+  - name: Encuentro Latino
+    date: '2026-12-14'
+    location: Tenerife GastroNavidad Market, Santa Cruz
+    region: North
+    address: Plaza de España
+    stylesEn: Bachata & Latin
+    stylesEs: Bachata y latino
+    url: https://www.instagram.com/guaguancoevents_tnfe/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Tenerife%20GastroNavidad%20Market%2C%20Plaza%20de%20Espa%C3%B1a%2C%20Santa%20Cruz%2C%20Tenerife
   - name: Latin Party
     date: '2026-12-18'
     location: Salvaje La Tejita, El Médano
@@ -201,4 +219,4 @@ oneOffEvents:
     stylesEs: Kizomba
     url: https://www.instagram.com/ensalitre_/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=MMDanza%2C%20Calle%20Eduardo%20Zamacois%2015%2C%20Santa%20Cruz%2C%20Tenerife
-lastModified: '2026-12-09T14:00:42.437Z'
+lastModified: '2026-12-10T09:36:46.044Z'

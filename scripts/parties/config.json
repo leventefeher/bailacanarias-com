@@ -997,6 +997,14 @@
       "firstSeen": "2026-12-09",
       "status": "rejected",
       "reason": "checked 2026-12-09: bio \"Dancer - Bailarina y coreógrafa profesional\"; personal dancer/choreographer account, not an organiser or venue"
+    },
+    {
+      "handle": "pecado_es",
+      "seenOn": "lamoviesocialclub",
+      "firstSeen": "2026-12-10",
+      "status": "rejected",
+      "checkedOn": "2026-12-10",
+      "reason": "drinks brand (bio: \"El chupito que Canarias estaba esperando\", pecadodrink.com), not an organiser"
     }
   ],
   "secondarySources": [
