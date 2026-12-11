@@ -1089,7 +1089,7 @@
       "stylesEn": "Salsa, Bachata, Kizomba & Zouk",
       "stylesEs": "Salsa, Bachata, Kizomba y Zouk",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/fieston_sbk_canarias/p/DffOS_1Mlc7/",
+      "url": "https://www.instagram.com/ensalitre_/reel/DgxT75dNoSA/",
       "firstSeen": "2026-09-28",
       "sightings": [
         {
@@ -1578,7 +1578,7 @@
       "stylesEn": "Salsa, Bachata & Reggaeton",
       "stylesEs": "Salsa, Bachata y Reggaeton",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/guinda_chillout/reel/DfZJsN4oBmG/",
+      "url": "https://www.instagram.com/guinda_chillout/reel/DgzXYNzIVgp/",
       "firstSeen": "2026-10-06",
       "sightings": [
         {
@@ -1604,10 +1604,16 @@
           "weekday": "Thursday",
           "postUrl": "https://www.instagram.com/guinda_chillout/reel/DfZJsN4oBmG/",
           "recordedOn": "2026-11-08"
+        },
+        {
+          "eventDate": "2026-12-17",
+          "weekday": "Thursday",
+          "postUrl": "https://www.instagram.com/guinda_chillout/reel/DgzXYNzIVgp/",
+          "recordedOn": "2026-12-11"
         }
       ],
       "declaredRecurring": true,
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-17",
       "status": "weekly",
       "weekday": "Thursday"
     },
@@ -2112,9 +2118,15 @@
           "weekday": "Friday",
           "postUrl": "https://www.instagram.com/maxxsalsatenerife/p/DghYi1mlR0I/",
           "recordedOn": "2026-12-04"
+        },
+        {
+          "eventDate": "2026-12-11",
+          "weekday": "Friday",
+          "postUrl": "https://www.instagram.com/stories/dondebailoentenerife/4049161218252145525/",
+          "recordedOn": "2026-12-11"
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-11",
       "status": "weekly",
       "weekday": "Friday",
       "declaredRecurring": true
@@ -2552,10 +2564,16 @@
           "weekday": "Wednesday",
           "postUrl": "https://www.instagram.com/stories/dondebailoentenerife/4047847418399692684/",
           "recordedOn": "2026-12-09"
+        },
+        {
+          "eventDate": "2026-12-16",
+          "weekday": "Wednesday",
+          "postUrl": "https://www.instagram.com/stories/dondebailoentenerife/4049207192404159851/",
+          "recordedOn": "2026-12-11"
         }
       ],
       "declaredRecurring": true,
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-16",
       "status": "weekly",
       "weekday": "Wednesday"
     },
