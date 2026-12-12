@@ -1005,6 +1005,22 @@
       "status": "rejected",
       "checkedOn": "2026-12-10",
       "reason": "drinks brand (bio: \"El chupito que Canarias estaba esperando\", pecadodrink.com), not an organiser"
+    },
+    {
+      "handle": "gastro_navidad_market",
+      "seenOn": "guaguancoevents_tnfe",
+      "firstSeen": "2026-12-12",
+      "status": "rejected",
+      "checkedOn": "2026-12-12",
+      "reason": "Christmas food market fest at Plaza de España (12 Dec-6 Jan), not a dance organiser; its one Encuentro Latino is run by guaguancoevents_tnfe, already a source"
+    },
+    {
+      "handle": "tenerife_dance_festival",
+      "seenOn": "dondebailoentenerife",
+      "firstSeen": "2026-12-12",
+      "status": "rejected",
+      "checkedOn": "2026-12-12",
+      "reason": "annual multi-day bachata festival (11-16 May 2027, ticketed via goandance), not an organiser of regular socials or parties"
     }
   ],
   "secondarySources": [

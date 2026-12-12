@@ -263,9 +263,15 @@
           "weekday": "Sunday",
           "postUrl": "https://www.instagram.com/zoukcanaryislands/p/DgfRuR0sx3m/",
           "recordedOn": "2026-12-04"
+        },
+        {
+          "eventDate": "2026-12-13",
+          "weekday": "Sunday",
+          "postUrl": "https://www.instagram.com/zoukcanaryislands/p/Dgzl8I_MBQm/",
+          "recordedOn": "2026-12-12"
         }
       ],
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-13",
       "status": "weekly",
       "weekday": "Sunday",
       "declaredRecurring": true,
@@ -1661,7 +1667,7 @@
         }
       ],
       "lastSeen": "2026-12-11",
-      "status": "upcoming",
+      "status": "past",
       "weekday": null
     },
     "kizevolution|salajuanitocopas": {
