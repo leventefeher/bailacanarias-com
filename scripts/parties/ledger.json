@@ -704,9 +704,15 @@
           "weekday": "Thursday",
           "postUrl": "https://www.instagram.com/p/DgsyKKQo32l/",
           "recordedOn": "2026-12-09"
+        },
+        {
+          "eventDate": "2026-12-17",
+          "weekday": "Thursday",
+          "postUrl": "https://www.instagram.com/p/Dg2JiYPt7Lt/",
+          "recordedOn": "2026-12-12"
         }
       ],
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-17",
       "status": "weekly",
       "weekday": "Thursday",
       "declaredRecurring": true
@@ -1569,9 +1575,15 @@
           "weekday": "Monday",
           "postUrl": "https://www.instagram.com/tenerifelatinsocial/reel/DgnGcQGtewT/",
           "recordedOn": "2026-12-10"
+        },
+        {
+          "eventDate": "2026-12-14",
+          "weekday": "Monday",
+          "postUrl": "https://www.instagram.com/tenerifelatinsocial/reel/Dg0JvuSJnfm/",
+          "recordedOn": "2026-12-12"
         }
       ],
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-14",
       "status": "weekly",
       "weekday": "Monday"
     },
@@ -2130,9 +2142,21 @@
           "weekday": "Friday",
           "postUrl": "https://www.instagram.com/stories/dondebailoentenerife/4049161218252145525/",
           "recordedOn": "2026-12-11"
+        },
+        {
+          "eventDate": "2026-12-18",
+          "weekday": "Friday",
+          "postUrl": "https://www.instagram.com/stories/maxxsalsatenerife/4050541072939923437/",
+          "recordedOn": "2026-12-12"
+        },
+        {
+          "eventDate": "2027-01-08",
+          "weekday": "Friday",
+          "postUrl": "https://www.instagram.com/stories/maxxsalsatenerife/4050541072939923437/",
+          "recordedOn": "2026-12-12"
         }
       ],
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2027-01-08",
       "status": "weekly",
       "weekday": "Friday",
       "declaredRecurring": true
