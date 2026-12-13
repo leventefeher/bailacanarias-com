@@ -57,24 +57,6 @@ parties:
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/DgschgIjU3W/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
-  - name: Bacanal
-    date: '2026-12-12'
-    location: Sala Juanito + Copas, La Laguna
-    region: North
-    address: Ctra. La Esperanza, km 2
-    stylesEn: Salsa, Bachata & Kizomba
-    stylesEs: Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/p/DgpWb9ZO26A/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife
-  - name: Guajira Latino
-    date: '2026-12-12'
-    location: Montaña Roja 2, Las Chafiras
-    region: South
-    address: Avd Daniel Feo 7
-    stylesEn: Salsa, Timba & Bachata
-    stylesEs: Salsa, Timba y Bachata
-    url: https://www.instagram.com/guaguancoevents_tnfe/p/DdOQ6TvxCcN/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife
   - name: Fiesta Latina
     date: '2026-12-13'
     location: La Pepa Food Market, Los Cristianos
@@ -210,4 +192,4 @@ oneOffEvents:
     stylesEs: Kizomba
     url: https://www.instagram.com/ensalitre_/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=MMDanza%2C%20Calle%20Eduardo%20Zamacois%2015%2C%20Santa%20Cruz%2C%20Tenerife
-lastModified: '2026-12-12T16:45:09.405Z'
+lastModified: '2026-12-13T10:05:35.767Z'
