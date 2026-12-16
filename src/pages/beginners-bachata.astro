@@ -10,10 +10,10 @@ const studioEmbed =
   'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2209.1534089671454!2d-16.839198801741905!3d28.24001658773581!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc6a8d00129c903f%3A0x9735d4a698e90f2a!2sTenerife%20Movement%20Studio!5e0!3m2!1sen!2ses!4v1793221408439!5m2!1sen!2ses';
 const whatsapp =
   'https://wa.me/34629178242?text=' +
-  encodeURIComponent("Hi! I'd like to join the beginners bachata group on Mondays.");
+  encodeURIComponent("Hi! I'd like to join the beginners bachata group on Mondays and Wednesdays.");
 
 const essentials = [
-  { label: 'When', value: 'Mondays, 18:00–19:00', note: 'Join any Monday' },
+  { label: 'When', value: 'Mondays & Wednesdays, 18:00–19:00', note: 'Come to one or both' },
   { label: 'Where', value: 'Tenerife Movement Studio', note: 'Los Gigantes' },
   { label: 'Price', value: '10€ per class', note: '35€ for 4 · 60€ per couple for 4' },
   { label: 'Who for', value: 'Complete beginners', note: 'No partner needed' },
@@ -61,14 +61,14 @@ const faqs = [
   },
   {
     q: 'What if I miss a week?',
-    a: 'Life happens. Message us and we will tell you what the group covered, and you can pick it back up the following Monday.',
+    a: 'Life happens. Message us and we will tell you what the group covered, and you can pick it back up at the next class.',
   },
 ];
 ---
 
 <Layout
   title="Beginners Bachata Classes in Los Gigantes, Tenerife"
-  description="A beginners bachata group every Monday at 18:00 at Tenerife Movement Studio, Los Gigantes. No partner and no experience needed. 10€ per class."
+  description="A beginners bachata group every Monday and Wednesday at 18:00 at Tenerife Movement Studio, Los Gigantes. No partner and no experience needed. 10€ per class."
   lang="en"
   hreflangEN="https://www.bailacanarias.com/beginners-bachata"
   hreflangES="https://www.bailacanarias.com/es/bachata-para-principiantes"
@@ -77,10 +77,10 @@ const faqs = [
 >
   <div class="page-header lp-hero" style={`--page-hero-img: url('${heroImage}');`}>
     <div class="container">
-      <p class="lp-eyebrow">Every Monday · Join any week</p>
+      <p class="lp-eyebrow">Mondays &amp; Wednesdays · Join any week</p>
       <h1>Learn to dance bachata from your very first step</h1>
       <p>
-        A beginners group in Los Gigantes, every Monday evening.
+        A beginners group in Los Gigantes, every Monday and Wednesday evening.
         No partner, no experience, no pressure.
       </p>
       <div class="lp-hero-actions">
@@ -187,7 +187,7 @@ const faqs = [
           allowfullscreen
         ></iframe>
         <p>
-          Come a few minutes early on your first Monday so we can say hello properly. It helps if
+          Come a few minutes early to your first class so we can say hello properly. It helps if
           you message us beforehand. We will look out for you at the door, and let you know if
           anything ever changes at short notice.
         </p>
@@ -217,7 +217,7 @@ const faqs = [
 
   <section class="cta-band">
     <div class="container">
-      <h2>Come and dance with us on Monday</h2>
+      <h2>Come and dance with us this week</h2>
       <p>
         Send us a message and we will save you a place in the group.
         It is the only thing you need to do before you turn up.
@@ -241,7 +241,7 @@ const faqs = [
     '@type': 'Course',
     'name': 'Beginners Bachata, Level 0',
     'description':
-      'A beginners bachata group class in Los Gigantes, Tenerife. Mondays 18:00–19:00 at Tenerife Movement Studio. No partner or previous experience needed.',
+      'A beginners bachata group class in Los Gigantes, Tenerife. Mondays and Wednesdays 18:00–19:00 at Tenerife Movement Studio. No partner or previous experience needed.',
     'url': 'https://www.bailacanarias.com/beginners-bachata/',
     'inLanguage': 'en',
     'educationalLevel': 'Beginner',
@@ -270,7 +270,7 @@ const faqs = [
         '@type': 'Schedule',
         'startDate': '2026-11-02',
         'repeatFrequency': 'P1W',
-        'byDay': 'https://schema.org/Monday',
+        'byDay': ['https://schema.org/Monday', 'https://schema.org/Wednesday'],
         'startTime': '18:00',
         'endTime': '19:00',
       },

@@ -11,10 +11,10 @@ const studioEmbed =
   'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2209.1534089671454!2d-16.839198801741905!3d28.24001658773581!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc6a8d00129c903f%3A0x9735d4a698e90f2a!2sTenerife%20Movement%20Studio!5e0!3m2!1sen!2ses!4v1793221408439!5m2!1sen!2ses';
 const whatsapp =
   'https://wa.me/34629178242?text=' +
-  encodeURIComponent('¡Hola! Me gustaría unirme al grupo de bachata para principiantes de los lunes.');
+  encodeURIComponent('¡Hola! Me gustaría unirme al grupo de bachata para principiantes de los lunes y miércoles.');
 
 const essentials = [
-  { label: 'Cuándo', value: 'Lunes, 18:00–19:00', note: 'Únete cualquier lunes' },
+  { label: 'Cuándo', value: 'Lunes y miércoles, 18:00–19:00', note: 'Ven a uno o a los dos' },
   { label: 'Dónde', value: 'Tenerife Movement Studio', note: 'Los Gigantes' },
   { label: 'Precio', value: '10€ por clase', note: '35€ por 4 · 60€ por pareja para 4' },
   { label: 'Para quién', value: 'Principiantes totales', note: 'Sin pareja' },
@@ -62,14 +62,14 @@ const faqs = [
   },
   {
     q: '¿Y si falto una semana?',
-    a: 'Pasa. Escríbenos y te contamos lo que vimos en el grupo, y retomas el lunes siguiente.',
+    a: 'Pasa. Escríbenos y te contamos lo que vimos en el grupo, y retomas en la siguiente clase.',
   },
 ];
 ---
 
 <Layout
   title="Clases de bachata para principiantes en Los Gigantes, Tenerife"
-  description="Grupo de bachata para principiantes todos los lunes a las 18:00 en Tenerife Movement Studio, Los Gigantes. Sin pareja y sin experiencia previa. 10€ por clase."
+  description="Grupo de bachata para principiantes todos los lunes y miércoles a las 18:00 en Tenerife Movement Studio, Los Gigantes. Sin pareja y sin experiencia previa. 10€ por clase."
   lang="es"
   hreflangEN="https://www.bailacanarias.com/beginners-bachata"
   hreflangES="https://www.bailacanarias.com/es/bachata-para-principiantes"
@@ -78,10 +78,10 @@ const faqs = [
 >
   <div class="page-header lp-hero" style={`--page-hero-img: url('${heroImage}');`}>
     <div class="container">
-      <p class="lp-eyebrow">Todos los lunes · Únete cuando quieras</p>
+      <p class="lp-eyebrow">Lunes y miércoles · Únete cuando quieras</p>
       <h1>Aprende a bailar bachata desde el primer paso</h1>
       <p>
-        Un grupo para principiantes en Los Gigantes, todos los lunes por la tarde.
+        Un grupo para principiantes en Los Gigantes, todos los lunes y miércoles por la tarde.
         Sin pareja, sin experiencia y sin presión.
       </p>
       <div class="lp-hero-actions">
@@ -188,7 +188,7 @@ const faqs = [
           allowfullscreen
         ></iframe>
         <p>
-          Ven unos minutos antes tu primer lunes para que podamos saludarte con calma. Ayuda mucho
+          Ven unos minutos antes a tu primera clase para que podamos saludarte con calma. Ayuda mucho
           que nos escribas antes: estaremos pendientes de ti en la puerta y te avisaremos si alguna
           vez hay un cambio de última hora.
         </p>
@@ -218,7 +218,7 @@ const faqs = [
 
   <section class="cta-band">
     <div class="container">
-      <h2>Nos vemos el lunes</h2>
+      <h2>Nos vemos esta semana</h2>
       <p>
         Escríbenos y te guardamos una plaza en el grupo.
         Es lo único que tienes que hacer antes de venir.
@@ -242,7 +242,7 @@ const faqs = [
     '@type': 'Course',
     'name': 'Bachata para principiantes, Nivel 0',
     'description':
-      'Clase de bachata en grupo para principiantes en Los Gigantes, Tenerife. Lunes de 18:00 a 19:00 en Tenerife Movement Studio. Sin pareja ni experiencia previa.',
+      'Clase de bachata en grupo para principiantes en Los Gigantes, Tenerife. Lunes y miércoles de 18:00 a 19:00 en Tenerife Movement Studio. Sin pareja ni experiencia previa.',
     'url': 'https://www.bailacanarias.com/es/bachata-para-principiantes/',
     'inLanguage': 'es',
     'educationalLevel': 'Principiante',
@@ -271,7 +271,7 @@ const faqs = [
         '@type': 'Schedule',
         'startDate': '2026-11-02',
         'repeatFrequency': 'P1W',
-        'byDay': 'https://schema.org/Monday',
+        'byDay': ['https://schema.org/Monday', 'https://schema.org/Wednesday'],
         'startTime': '18:00',
         'endTime': '19:00',
       },
