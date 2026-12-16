@@ -206,6 +206,18 @@
       "url": "https://www.instagram.com/ritualsbkz/",
       "addedOn": "2026-11-19",
       "note": "verified: bio \"Nueva sesión de baile en Tenerife\"; brand-new SBKZ session account (1 post, 18 Nov teaser \"Próximamente\") co-posted with leobailetenerife and tagging sesionesbailetenerife/bailesocialsbktenerife. No date or venue announced yet. First seen in leobailetenerife grid"
+    },
+    {
+      "handle": "ruta_salsera",
+      "url": "https://www.instagram.com/ruta_salsera/",
+      "addedOn": "2026-12-16",
+      "note": "verified: bio \"RUTA SALSERA TENERIFE - Salsa, bachata y merengue\" with a dated monthly route of free outdoor socials around Tenerife towns (Dec: La Cuesta, Valle de Guerra, Barroso/La Orotava; one date on La Palma - filter to Tenerife). Venue is a different town plaza each edition. First seen as story mention on bailesocialsbktenerife"
+    },
+    {
+      "handle": "caribelatinbar2026",
+      "url": "https://www.instagram.com/caribelatinbar2026/",
+      "addedOn": "2026-12-16",
+      "note": "verified: venue Caribe Latin Bar, C.C. San Telmo (Local 11 C), Los Cristianos (bio: salsa, merengue, bachata, reggaetón, cocktails). Mixed use - record only flyers that name salsa/bachata/kizomba. First seen as story mention on bailesocialsbktenerife"
     }
   ],
   "discovered": [
@@ -1021,6 +1033,20 @@
       "status": "rejected",
       "checkedOn": "2026-12-12",
       "reason": "annual multi-day bachata festival (11-16 May 2027, ticketed via goandance), not an organiser of regular socials or parties"
+    },
+    {
+      "handle": "guillen.dj",
+      "seenOn": "guaguancoevents_tnfe",
+      "firstSeen": "2026-12-16",
+      "status": "rejected",
+      "checkedOn": "2026-12-16",
+      "reason": "DJ for hire (bio: weddings, companies, private parties); played Encuentro Latino, which guaguancoevents_tnfe already covers"
+    },
+    {
+      "handle": "magdalenog",
+      "seenOn": "tenerifelatinsocial",
+      "firstSeen": "2026-12-16",
+      "status": "unverified"
     }
   ],
   "secondarySources": [
