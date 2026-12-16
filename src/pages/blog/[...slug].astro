@@ -1,18 +1,18 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import MailchimpForm from '../../components/MailchimpForm.astro';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
   return posts.map(post => ({
-    params: { slug: post.slug },
+    params: { slug: post.id },
     props: { post },
   }));
 }
 
 const { post } = Astro.props;
-const { Content } = await post.render();
+const { Content } = await render(post);
 const lang = post.data.lang ?? 'en';
 ---
 
@@ -20,6 +20,8 @@ const lang = post.data.lang ?? 'en';
   title={post.data.title}
   description={post.data.description}
   lang={lang}
+  hreflangEN={lang === 'en' ? Astro.url.href : post.data.translation && new URL(post.data.translation, Astro.site).href}
+  hreflangES={lang === 'es' ? Astro.url.href : post.data.translation && new URL(post.data.translation, Astro.site).href}
 >
   <div class="page-header">
     <div class="container">

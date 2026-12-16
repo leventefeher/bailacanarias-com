@@ -4,6 +4,7 @@ description: "A genre of music and social dance originating from the Dominican R
 pubDate: 2023-11-18
 author: "Levente Feher"
 lang: en
+translation: /es/que-es-la-bachata/
 tags: ["bachata", "dance styles", "dominican republic"]
 ---
 

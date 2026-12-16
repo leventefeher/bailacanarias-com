@@ -13,6 +13,8 @@ const blog = defineCollection({
     tags: z.array(z.string()).default([]),
     image: z.string().optional(),
     draft: z.boolean().default(false),
+    // Path of the same article in the other language, for hreflang and the EN/ES switcher
+    translation: z.string().optional(),
   }),
 });
 

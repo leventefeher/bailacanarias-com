@@ -37,6 +37,14 @@ const partnersList = data?.partners ?? [];
             <div class="card card-accent">
               <h2>{partner.name}</h2>
               <p>{partner.descriptionEs}</p>
+              {partner.website && (
+                <p style="margin-top:1rem;">
+                  <a href={partner.website} target="_blank" rel="noopener" style="font-weight:700;">
+                    Visitar la web <span aria-hidden="true">→</span>
+                    <span class="sr-only"> (se abre en una pestaña nueva)</span>
+                  </a>
+                </p>
+              )}
             </div>
           ))
         }

@@ -91,6 +91,7 @@ export default config({
         partners: fields.array(
           fields.object({
             name: fields.text({ label: 'Name' }),
+            website: fields.text({ label: 'Website URL (optional, e.g. https://example.com/)' }),
             descriptionEn: fields.text({ label: 'Description (EN)', multiline: true }),
             descriptionEs: fields.text({ label: 'Description (ES)', multiline: true }),
           }),

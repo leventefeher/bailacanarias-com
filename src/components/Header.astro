@@ -23,6 +23,7 @@ const enToEs: Record<string, string> = {
   '/levente-feher/': '/es/levente-feher/',
   '/our-partners/': '/es/nuestros-socios/',
   '/what-is-bachata/': '/es/que-es-la-bachata/',
+  '/blog/what-is-bachata/': '/es/que-es-la-bachata/',
   '/privacy-policy/': '/es/politica-de-privacidad/',
 };
 
@@ -38,31 +39,61 @@ const esToEn: Record<string, string> = {
   '/es/recursos/': '/resources/',
   '/es/levente-feher/': '/levente-feher/',
   '/es/nuestros-socios/': '/our-partners/',
-  '/es/que-es-la-bachata/': '/what-is-bachata/',
+  '/es/que-es-la-bachata/': '/blog/what-is-bachata/',
   '/es/politica-de-privacidad/': '/privacy-policy/',
 };
 
 const altHref = lang === 'en' ? (enToEs[path] ?? '/es/') : (esToEn[path] ?? '/');
 
 const navEn = [
-  { label: 'Dance styles', href: '/our-dance-styles/' },
-  { label: 'Learn to dance', href: '/dance-with-us/' },
-  { label: 'Parties', href: '/where-to-dance-in-tenerife/' },
-  { label: 'Resources', href: '/resources/' },
-  { label: 'Who we are', href: '/who-we-are/' },
-  { label: 'Contact', href: '/contact/' },
+  {
+    label: 'Group classes',
+    href: '/dance-with-us/',
+    match: ['/beginners-bachata/', '/our-dance-styles/'],
+  },
+  { label: 'Private lessons', href: '/private-bachata-classes/' },
+  { label: 'Parties & Socials', href: '/where-to-dance-in-tenerife/' },
+  {
+    label: 'About',
+    children: [
+      { label: 'Who we are', href: '/who-we-are/', match: ['/levente-feher/'] },
+      { label: 'Our partners', href: '/our-partners/' },
+      { label: 'Learning resources', href: '/resources/', match: ['/what-is-bachata/', '/blog/*'] },
+      { label: 'Contact', href: '/contact/' },
+    ],
+  },
 ];
 
 const navEs = [
-  { label: 'Estilos de baile', href: '/es/nuestros-estilos-de-baile/' },
-  { label: 'Aprende a bailar', href: '/es/aprende-a-bailar-con-nosotros/' },
-  { label: 'Fiestas', href: '/es/donde-bailar-sbk-in-tenerife-salsa-bachata-kizomba/' },
-  { label: 'Recursos', href: '/es/recursos/' },
-  { label: 'Quiénes somos', href: '/es/quienes-somos/' },
-  { label: 'Contacto', href: '/es/contacto/' },
+  {
+    label: 'Clases en grupo',
+    href: '/es/aprende-a-bailar-con-nosotros/',
+    match: ['/es/bachata-para-principiantes/', '/es/nuestros-estilos-de-baile/'],
+  },
+  { label: 'Clases privadas', href: '/es/clases-privadas-de-bachata/' },
+  { label: 'Fiestas y sociales', href: '/es/donde-bailar-sbk-in-tenerife-salsa-bachata-kizomba/' },
+  {
+    label: 'Sobre nosotros',
+    children: [
+      { label: 'Quiénes somos', href: '/es/quienes-somos/', match: ['/es/levente-feher/'] },
+      { label: 'Nuestros socios', href: '/es/nuestros-socios/' },
+      { label: 'Recursos de aprendizaje', href: '/es/recursos/', match: ['/es/que-es-la-bachata/', '/blog/*'] },
+      { label: 'Contacto', href: '/es/contacto/' },
+    ],
+  },
 ];
 
-const nav = lang === 'es' ? navEs : navEn;
+// `match`: other pages that belong to this item's section, so it stays highlighted there.
+// A trailing `*` matches everything under that path (e.g. every blog post).
+type NavLink = { label: string; href: string; match?: string[] };
+type NavItem = NavLink | { label: string; children: NavLink[] };
+
+const nav: NavItem[] = lang === 'es' ? navEs : navEn;
+
+const isCurrent = (link: NavLink) => path === link.href;
+const isActive = (link: NavLink) =>
+  isCurrent(link) ||
+  (link.match ?? []).some((m) => (m.endsWith('*') ? path.startsWith(m.slice(0, -1)) : path === m));
 const homeHref = lang === 'es' ? '/es/' : '/';
 ---
 
@@ -119,11 +150,40 @@ const homeHref = lang === 'es' ? '/es/' : '/';
 
     <nav class="header-nav" id="main-nav" aria-label="Main navigation">
       {
-        nav.map((item) => (
-          <a href={item.href} class={path === item.href ? 'active' : ''}>
-            {item.label}
-          </a>
-        ))
+        nav.map((item, i) =>
+          'children' in item ? (
+            <div class="nav-dropdown">
+              <button
+                type="button"
+                class:list={['nav-dropdown-toggle', { active: item.children.some(isActive) }]}
+                aria-expanded="false"
+                aria-controls={`nav-submenu-${i}`}
+              >
+                {item.label}
+                <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div class="nav-dropdown-menu" id={`nav-submenu-${i}`}>
+                {item.children.map((child) => (
+                  <a
+                    href={child.href}
+                    class={isActive(child) ? 'active' : ''}
+                    aria-current={isCurrent(child) ? 'page' : undefined}
+                  >
+                    {child.label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          ) : (
+            <a
+              href={item.href}
+              class={isActive(item) ? 'active' : ''}
+              aria-current={isCurrent(item) ? 'page' : undefined}
+            >
+              {item.label}
+            </a>
+          )
+        )
       }
     </nav>
 
@@ -166,5 +226,35 @@ const homeHref = lang === 'es' ? '/es/' : '/';
   toggle?.addEventListener('click', () => {
     const isOpen = nav?.classList.toggle('open');
     toggle.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  // "About" dropdown: opens on hover/focus via CSS on desktop; the button toggles it
+  // for touch, keyboard and the mobile menu.
+  const dropdowns = document.querySelectorAll<HTMLElement>('.nav-dropdown');
+  const setOpen = (dd: HTMLElement, open: boolean) => {
+    dd.classList.toggle('open', open);
+    dd.querySelector('.nav-dropdown-toggle')?.setAttribute('aria-expanded', String(open));
+  };
+  dropdowns.forEach((dd) => {
+    const btn = dd.querySelector<HTMLButtonElement>('.nav-dropdown-toggle');
+    btn?.addEventListener('click', () => setOpen(dd, !dd.classList.contains('open')));
+    dd.addEventListener('mouseenter', () => btn?.setAttribute('aria-expanded', 'true'));
+    dd.addEventListener('mouseleave', () => {
+      if (!dd.classList.contains('open')) btn?.setAttribute('aria-expanded', 'false');
+    });
+    dd.addEventListener('focusout', (e) => {
+      if (!dd.contains(e.relatedTarget as Node | null)) setOpen(dd, false);
+    });
+    dd.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && dd.classList.contains('open')) {
+        setOpen(dd, false);
+        btn?.focus();
+      }
+    });
+  });
+  document.addEventListener('click', (e) => {
+    dropdowns.forEach((dd) => {
+      if (!dd.contains(e.target as Node)) setOpen(dd, false);
+    });
   });
 </script>
