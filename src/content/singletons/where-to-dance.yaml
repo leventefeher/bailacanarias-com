@@ -23,7 +23,7 @@ parties:
 
       Papacito | Wild Tenerife, Los Cristianos | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/fuegopegao/ | https://www.google.com/maps/search/?api=1&query=Wild%20Tenerife%2C%20CC%20San%20Telmo%2C%20Av.%20La%20Habana%2011%2C%20Los%20Cristianos%2C%20Tenerife | South
 
-      Miércoles SBK | Sala Goiter, El Médano | SBK | SBK | https://www.instagram.com/dondebailoentenerife/ | https://www.google.com/maps/search/?api=1&query=Sala%20Goiter%2C%20Avda.%20Jos%C3%A9%20Miguel%20Galv%C3%A1n%20Bello%2C%20Edificio%20Magallanes%206%2C%20Local%209%2C%20El%20M%C3%A9dano%2C%20Tenerife | South
+      Miércoles SBK | Sala Goiter, El Médano | SBK | SBK | https://www.instagram.com/dondebailoentenerife/reel/Dg5zklcN9xP/ | https://www.google.com/maps/search/?api=1&query=Sala%20Goiter%2C%20Avda.%20Jos%C3%A9%20Miguel%20Galv%C3%A1n%20Bello%2C%20Edificio%20Magallanes%206%2C%20Local%209%2C%20El%20M%C3%A9dano%2C%20Tenerife | South
   - dayEn: Thursday
     dayEs: Jueves
     dayNoteEn: Check Instagram for Thursday events.
@@ -57,24 +57,6 @@ parties:
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/Dg8FBWNDZ0T/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
-  - name: Fiesta Latina
-    date: '2026-12-16'
-    location: La Pepa Food Market, Los Cristianos
-    region: South
-    address: ""
-    stylesEn: Salsa, Bachata & Kizomba
-    stylesEs: Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/p/Dg9vzLHsqzi/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=La%20Pepa%20Food%20Market%2C%20Los%20Cristianos%2C%20Tenerife
-  - name: Salsa y Bachata
-    date: '2026-12-16'
-    location: Caribe Latin Bar, Los Cristianos
-    region: South
-    address: C.C. San Telmo, Local 11 C
-    stylesEn: Salsa & Bachata
-    stylesEs: Salsa y Bachata
-    url: https://www.instagram.com/caribelatinbar2026/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Caribe%20Latin%20Bar%2C%20C.C.%20San%20Telmo%2C%20Local%2011%20C%2C%20Los%20Cristianos%2C%20Tenerife
   - name: Latin Party
     date: '2026-12-18'
     location: Salvaje La Tejita, El Médano
@@ -100,7 +82,7 @@ oneOffEvents:
     address: Av. Daniel Feo 9
     stylesEn: Salsa, Bachata, Kizomba & Zouk
     stylesEs: Salsa, Bachata, Kizomba y Zouk
-    url: https://www.instagram.com/ensalitre_/reel/DgxT75dNoSA/
+    url: https://www.instagram.com/ensalitre_/reel/Dg-cPGoREqe/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Av.%20Daniel%20Feo%209%2C%20Las%20Chafiras%2C%20Tenerife
   - name: La Crema
     date: '2026-12-19'
@@ -120,6 +102,15 @@ oneOffEvents:
     stylesEs: Bachata
     url: https://eventoenlista.com/index.php?q=inscripcion&evento=628831ba-e8b3-11f1-ba05-ac1f6bb3e906
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife
+  - name: Salsatón
+    date: '2026-12-19'
+    location: Sala Juanito + Copas, La Laguna
+    region: North
+    address: Ctra. La Esperanza, km 2
+    stylesEn: Salsa, Merengue & Bachata
+    stylesEs: Salsa, Merengue y Bachata
+    url: https://www.instagram.com/salajuanitomascopas/p/DhBOxZnNHTD/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife
   - name: Ruta Salsera
     date: '2026-12-20'
     location: Plaza de Barroso, Barroso, La Orotava
@@ -154,7 +145,7 @@ oneOffEvents:
     address: Calle Fernando Arozena Quintero 5
     stylesEn: Merengue, Salsa, Bachata & Kizomba
     stylesEs: Merengue, Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/p/Dghetf-qBul/
+    url: https://www.instagram.com/embrujotenerife/p/Dg2n8-qtMQE/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Bali%2C%20Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife
   - name: Fin de Año La Gran Fiesta Latina
     date: '2026-12-31'
@@ -201,4 +192,4 @@ oneOffEvents:
     stylesEs: Kizomba
     url: https://www.instagram.com/ensalitre_/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=MMDanza%2C%20Calle%20Eduardo%20Zamacois%2015%2C%20Santa%20Cruz%2C%20Tenerife
-lastModified: '2026-12-16T12:09:39.481Z'
+lastModified: '2026-12-17T12:29:08.643Z'

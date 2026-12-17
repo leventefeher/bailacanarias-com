@@ -1046,7 +1046,25 @@
       "handle": "magdalenog",
       "seenOn": "tenerifelatinsocial",
       "firstSeen": "2026-12-16",
-      "status": "unverified"
+      "status": "rejected",
+      "checkedOn": "2026-12-17",
+      "reason": "personal account (bio: CEO of a tourism company, \"amante del baile (SBK)\"); not an organiser or venue"
+    },
+    {
+      "handle": "rachel.dd_",
+      "seenOn": "ensalitre_",
+      "firstSeen": "2026-12-17",
+      "status": "rejected",
+      "checkedOn": "2026-12-17",
+      "reason": "videographer/photographer (bio: works for @ensalitre_), not an organiser"
+    },
+    {
+      "handle": "canarymarketplace",
+      "seenOn": "ruta_salsera",
+      "firstSeen": "2026-12-17",
+      "status": "rejected",
+      "checkedOn": "2026-12-17",
+      "reason": "producer of markets/fairs across Canarias (current: Los Realejos Christmas market); not a dance organiser or venue"
     }
   ],
   "secondarySources": [
