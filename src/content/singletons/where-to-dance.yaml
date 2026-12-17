@@ -84,14 +84,14 @@ oneOffEvents:
     stylesEs: Salsa, Bachata, Kizomba y Zouk
     url: https://www.instagram.com/ensalitre_/reel/Dg-cPGoREqe/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Av.%20Daniel%20Feo%209%2C%20Las%20Chafiras%2C%20Tenerife
-  - name: La Crema
+  - name: La Crema (cancelled / cancelada)
     date: '2026-12-19'
     location: Sala Juanito + Copas, La Laguna
     region: North
     address: Ctra. La Esperanza, km 2
-    stylesEn: Salsa & Bachata
-    stylesEs: Salsa y Bachata
-    url: https://www.instagram.com/p/DgsVBbHxeg1/
+    stylesEn: "Cancelled: the venue is hosting private Christmas events"
+    stylesEs: "Cancelada: la sala tiene eventos privados de Navidad"
+    url: https://www.instagram.com/lacrematenerife/reel/Dg-eM6fIund/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife
   - name: Noche de Maestros Internacionales
     date: '2026-12-19'
