@@ -32,7 +32,11 @@ if (!obsPath || obsPath.startsWith('--')) {
   process.exit(1);
 }
 
-const rules = JSON.parse(readFileSync(CONFIG, 'utf8')).rules;
+const config = JSON.parse(readFileSync(CONFIG, 'utf8'));
+const rules = config.rules;
+const overrides = Object.fromEntries(
+  Object.entries(config.eventOverrides ?? {}).filter(([k]) => !k.startsWith('_'))
+);
 const ledger = JSON.parse(readFileSync(LEDGER, 'utf8'));
 const observations = JSON.parse(readFileSync(resolve(process.cwd(), obsPath), 'utf8'));
 
@@ -53,6 +57,32 @@ const keyOf = (e) =>
 const weekdayOf = (iso) => WEEKDAYS[new Date(`${iso}T12:00:00Z`).getUTCDay()];
 const daysBetween = (a, b) => Math.round((new Date(b) - new Date(a)) / DAY);
 
+// ------------------------------------------------------------- renames ----
+//
+// A venue that changes its name (or that the page listed under the wrong name)
+// would otherwise split one weekly night into two ledger entries. A renameTo
+// override folds the old key into the new one, and keeps routing flyers that
+// still use the old name there.
+
+const renamed = new Map(); // old key -> { key, fields }
+for (const [oldKey, o] of Object.entries(overrides)) {
+  if (o.renameTo) renamed.set(oldKey, { key: keyOf(o.renameTo), fields: o.renameTo });
+}
+
+for (const [oldKey, { key, fields }] of renamed) {
+  const old = ledger.events[oldKey];
+  if (!old) continue;
+  const target = (ledger.events[key] ??= { ...old, sightings: [] });
+  Object.assign(target, fields);
+  for (const s of old.sightings) {
+    if (!target.sightings.some((x) => x.eventDate === s.eventDate)) target.sightings.push(s);
+  }
+  target.sightings.sort((a, b) => a.eventDate.localeCompare(b.eventDate));
+  target.lastSeen = target.sightings.at(-1)?.eventDate ?? target.lastSeen;
+  if (old.declaredRecurring) target.declaredRecurring = true;
+  delete ledger.events[oldKey];
+}
+
 // ---------------------------------------------------------------- ingest ----
 
 let newEvents = 0;
@@ -61,6 +91,8 @@ let newSightings = 0;
 for (const post of observations.posts ?? []) {
   for (const event of post.events ?? []) {
     if (!event.name || !event.eventDate) continue;
+    const rename = renamed.get(keyOf(event));
+    if (rename) Object.assign(event, rename.fields);
     const key = keyOf(event);
     const entry = (ledger.events[key] ??= {
       name: event.name,
@@ -139,7 +171,17 @@ for (const [key, entry] of Object.entries(ledger.events)) {
     }
   }
 
-  if (recurringOn) {
+  const override = overrides[key] ?? {};
+  if (recurringOn && override.weekday) recurringOn = override.weekday;
+
+  if (recurringOn && override.pausedUntil && today < override.pausedUntil) {
+    // On a break: off the weekly schedule, but its announced return dates still show.
+    entry.status = 'paused';
+    entry.weekday = recurringOn;
+    for (const date of entry.sightings.map((s) => s.eventDate).filter((d) => d >= today)) {
+      oneOffs.push({ entry, date });
+    }
+  } else if (recurringOn) {
     const stale = daysBetween(entry.lastSeen, today) > rules.weeksUnseenToDrop * 7;
     entry.status = stale ? 'dormant' : 'weekly';
     entry.weekday = recurringOn;

@@ -181,7 +181,7 @@
       "handle": "golosinasessiontenerife",
       "url": "https://www.instagram.com/golosinasessiontenerife/",
       "addedOn": "2026-10-27",
-      "note": "verified: party brand Golosina Session (bio: \"Party and entertainment service - Tu mejor sesión de baile\"); runs bachata nights at Camerino 74 Piano Bar, Santa Cruz (C. Antonio Domínguez Alfonso 28)"
+      "note": "verified: party brand Golosina Session (bio: \"Party and entertainment service - Tu mejor sesión de baile\"); runs weekly Thursday bachata nights at Mazal (@mazal_tenerife), Calle La Noria / C. Antonio Domínguez Alfonso 28, Santa Cruz - the venue formerly listed as Camerino 74. Record its events with venue \"Mazal\"."
     },
     {
       "handle": "maxxsalsatenerife",
@@ -1117,6 +1117,25 @@
       "note": "Hosts SBK AND commercial nights. Sundays are reliably SBK. Anything listed on EventoEnLista is suitable (that site only carries the SBK side). From their own Instagram, Fridays and Saturdays are often COMMERCIAL - do not assume a Bambu post is a dance social; confirm the flyer names salsa/bachata/kizomba/zouk before recording it."
     }
   ],
+  "eventOverrides": {
+    "_comment": "Hand corrections the update script applies on every run, keyed by ledger event key (name|venue, normalised). renameTo: merge this key into another and stop flyers under the old venue name from overwriting it. weekday: force the weekly slot. pausedUntil (ISO date): keep the event off the weekly schedule until that date and show its upcoming dates as one-offs instead; it lapses on its own. Always give a note with the evidence and the date set.",
+    "golosinasession|camerino74": {
+      "renameTo": {
+        "name": "Golosina Session",
+        "venue": "Mazal",
+        "address": "Calle La Noria 28"
+      },
+      "note": "2026-12-18: bio says Cada JUEVES at MAZAL, Calle La Noria 28; winter reels say Thursdays are at @mazal_tenerife; the 17 Dec flyer carries the Mazal logo at C. Antonio Domínguez Alfonso 28. Same address as the old Camerino 74 listing."
+    },
+    "djkiko|laguindachillout": {
+      "weekday": "Sunday",
+      "note": "2026-12-18: La Guinda advertises DJ Kiko latin tardeo on Sundays from 18:00 (29 Nov, 13 Dec, 20 Dec); no Friday DJ Kiko night since 4 Dec. Remove if Fridays return."
+    },
+    "ritmo|tramps": {
+      "pausedUntil": "2027-01-07",
+      "note": "2026-12-18: leobailetenerife story says 17 Dec was the last Ritmo of the year and it returns Thursday 7 Jan 2027."
+    }
+  },
   "rules": {
     "sightingsToPromote": 3,
     "daysSpanToPromote": 14,

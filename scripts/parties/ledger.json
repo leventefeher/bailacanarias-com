@@ -663,78 +663,6 @@
       "status": "past",
       "weekday": null
     },
-    "golosinasession|camerino74": {
-      "name": "Golosina Session",
-      "venue": "Camerino 74",
-      "area": "Santa Cruz",
-      "region": "North",
-      "address": "Calle Antonio Domínguez Alfonso 28",
-      "stylesEn": "Bachata",
-      "stylesEs": "Bachata",
-      "mapsUrl": "",
-      "url": "https://www.instagram.com/golosinasessiontenerife/p/Dg2JiYPt7Lt/",
-      "firstSeen": "2026-09-23",
-      "sightings": [
-        {
-          "eventDate": "2026-09-24",
-          "weekday": "Thursday",
-          "postUrl": "https://www.instagram.com/reel/DdmE0LiMiih/",
-          "recordedOn": "2026-09-23"
-        },
-        {
-          "eventDate": "2026-10-29",
-          "weekday": "Thursday",
-          "postUrl": "https://www.instagram.com/golosinasessiontenerife/p/De8pKySN1Yc/",
-          "recordedOn": "2026-10-27"
-        },
-        {
-          "eventDate": "2026-11-05",
-          "weekday": "Thursday",
-          "postUrl": "https://www.instagram.com/golosinasessiontenerife/p/DfSY1blNF30/",
-          "recordedOn": "2026-11-04"
-        },
-        {
-          "eventDate": "2026-11-12",
-          "weekday": "Thursday",
-          "postUrl": "https://www.instagram.com/p/DfgtSGkNfN4/",
-          "recordedOn": "2026-11-09"
-        },
-        {
-          "eventDate": "2026-11-19",
-          "weekday": "Thursday",
-          "postUrl": "https://www.instagram.com/golosinasessiontenerife/p/Df1R2fatU-4/",
-          "recordedOn": "2026-11-17"
-        },
-        {
-          "eventDate": "2026-11-26",
-          "weekday": "Thursday",
-          "postUrl": "https://www.instagram.com/p/DgIN0IEN62w/",
-          "recordedOn": "2026-11-25"
-        },
-        {
-          "eventDate": "2026-12-03",
-          "weekday": "Thursday",
-          "postUrl": "https://www.instagram.com/p/DgcV8VwNPTZ/",
-          "recordedOn": "2026-12-02"
-        },
-        {
-          "eventDate": "2026-12-10",
-          "weekday": "Thursday",
-          "postUrl": "https://www.instagram.com/p/DgsyKKQo32l/",
-          "recordedOn": "2026-12-09"
-        },
-        {
-          "eventDate": "2026-12-17",
-          "weekday": "Thursday",
-          "postUrl": "https://www.instagram.com/p/Dg2JiYPt7Lt/",
-          "recordedOn": "2026-12-12"
-        }
-      ],
-      "lastSeen": "2026-12-17",
-      "status": "weekly",
-      "weekday": "Thursday",
-      "declaredRecurring": true
-    },
     "lasalsera|salajuanitocopas": {
       "name": "La Salsera",
       "venue": "Sala Juanito + Copas",
@@ -1033,7 +961,7 @@
       ],
       "lastSeen": "2026-12-20",
       "status": "weekly",
-      "weekday": "Friday"
+      "weekday": "Sunday"
     },
     "deseolatino|montanaroja2": {
       "name": "Deseo Latino",
@@ -2328,7 +2256,7 @@
         }
       ],
       "lastSeen": "2027-01-07",
-      "status": "weekly",
+      "status": "paused",
       "weekday": "Thursday"
     },
     "kizombasbknight|salvajelatejita": {
@@ -2903,6 +2831,78 @@
       "lastSeen": "2026-12-17",
       "status": "weekly",
       "weekday": "Thursday"
+    },
+    "golosinasession|mazal": {
+      "name": "Golosina Session",
+      "venue": "Mazal",
+      "area": "Santa Cruz",
+      "region": "North",
+      "address": "Calle La Noria 28",
+      "stylesEn": "Bachata",
+      "stylesEs": "Bachata",
+      "mapsUrl": "",
+      "url": "https://www.instagram.com/golosinasessiontenerife/p/Dg2JiYPt7Lt/",
+      "firstSeen": "2026-09-23",
+      "sightings": [
+        {
+          "eventDate": "2026-09-24",
+          "weekday": "Thursday",
+          "postUrl": "https://www.instagram.com/reel/DdmE0LiMiih/",
+          "recordedOn": "2026-09-23"
+        },
+        {
+          "eventDate": "2026-10-29",
+          "weekday": "Thursday",
+          "postUrl": "https://www.instagram.com/golosinasessiontenerife/p/De8pKySN1Yc/",
+          "recordedOn": "2026-10-27"
+        },
+        {
+          "eventDate": "2026-11-05",
+          "weekday": "Thursday",
+          "postUrl": "https://www.instagram.com/golosinasessiontenerife/p/DfSY1blNF30/",
+          "recordedOn": "2026-11-04"
+        },
+        {
+          "eventDate": "2026-11-12",
+          "weekday": "Thursday",
+          "postUrl": "https://www.instagram.com/p/DfgtSGkNfN4/",
+          "recordedOn": "2026-11-09"
+        },
+        {
+          "eventDate": "2026-11-19",
+          "weekday": "Thursday",
+          "postUrl": "https://www.instagram.com/golosinasessiontenerife/p/Df1R2fatU-4/",
+          "recordedOn": "2026-11-17"
+        },
+        {
+          "eventDate": "2026-11-26",
+          "weekday": "Thursday",
+          "postUrl": "https://www.instagram.com/p/DgIN0IEN62w/",
+          "recordedOn": "2026-11-25"
+        },
+        {
+          "eventDate": "2026-12-03",
+          "weekday": "Thursday",
+          "postUrl": "https://www.instagram.com/p/DgcV8VwNPTZ/",
+          "recordedOn": "2026-12-02"
+        },
+        {
+          "eventDate": "2026-12-10",
+          "weekday": "Thursday",
+          "postUrl": "https://www.instagram.com/p/DgsyKKQo32l/",
+          "recordedOn": "2026-12-09"
+        },
+        {
+          "eventDate": "2026-12-17",
+          "weekday": "Thursday",
+          "postUrl": "https://www.instagram.com/p/Dg2JiYPt7Lt/",
+          "recordedOn": "2026-12-12"
+        }
+      ],
+      "lastSeen": "2026-12-17",
+      "status": "weekly",
+      "weekday": "Thursday",
+      "declaredRecurring": true
     }
   },
   "manual": {

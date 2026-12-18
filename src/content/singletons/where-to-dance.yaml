@@ -29,19 +29,15 @@ parties:
     dayNoteEn: Check Instagram for Thursday events.
     dayNoteEs: Consulta Instagram para eventos del jueves.
     eventsRaw: |-
-      Golosina Session | Camerino 74, Santa Cruz | Bachata | Bachata | https://www.instagram.com/p/Dg2JiYPt7Lt/ | https://www.google.com/maps/search/?api=1&query=Camerino%2074%2C%20Calle%20Antonio%20Dom%C3%ADnguez%20Alfonso%2028%2C%20Santa%20Cruz%2C%20Tenerife | North
-
       Jueves Latinos | La Guinda Chill Out, Puerto de la Cruz | Salsa, Bachata & Reggaeton | Salsa, Bachata y Reggaeton | https://www.instagram.com/guinda_chillout/reel/DgzXYNzIVgp/ | https://www.google.com/maps/search/?api=1&query=La%20Guinda%20Chill%20Out%2C%20Calle%20Acevi%C3%B1o%2021%2C%20Puerto%20de%20la%20Cruz%2C%20Tenerife | North
 
-      Ritmo | Tramps, Playa de las Américas | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/leobailetenerife/ | https://www.google.com/maps/search/?api=1&query=Tramps%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife | South
-
       Jueves Latinos | Caribe Latin Bar, Los Cristianos | Salsa, Bachata & Merengue | Salsa, Bachata y Merengue | https://www.instagram.com/caribelatinbar2026/ | https://www.google.com/maps/search/?api=1&query=Caribe%20Latin%20Bar%2C%20C.C.%20San%20Telmo%2C%20Local%2011%20C%2C%20Los%20Cristianos%2C%20Tenerife | South
+
+      Golosina Session | Mazal, Santa Cruz | Bachata | Bachata | https://www.instagram.com/p/Dg2JiYPt7Lt/ | https://www.google.com/maps/search/?api=1&query=Mazal%2C%20Calle%20La%20Noria%2028%2C%20Santa%20Cruz%2C%20Tenerife | North
   - dayEn: Friday
     dayEs: Viernes
     eventsRaw: |-
       Rumbatón | Sala Juanito + Copas, La Laguna | Salsa, Bachata & Merengue | Salsa, Bachata y Merengue | https://www.instagram.com/p/Dg6CPjXN8tk/ | https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife | North
-
-      DJ Kiko | La Guinda Chill Out, Puerto de la Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/guinda_chillout/reel/Dg73WmKoZpm/ | https://www.google.com/maps/search/?api=1&query=La%20Guinda%20Chill%20Out%2C%20Calle%20Acevi%C3%B1o%2021%2C%20Puerto%20de%20la%20Cruz%2C%20Tenerife | North
 
       Fiesta Latina | Xanadú Restaurante, Guargacho | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/dondebailoentenerife/ | https://www.google.com/maps/search/?api=1&query=Xanad%C3%BA%20Restaurante%2C%20Guargacho%2C%20Tenerife | South
 
@@ -56,6 +52,8 @@ parties:
     dayEs: Domingo
     eventsRaw: |-
       Social 100% Zouk | Santa Cruz | Zouk | Zouk | https://www.instagram.com/zoukcanaryislands/p/DhDyzg7ARBO/ | https://www.google.com/maps/search/?api=1&query=Av.%20de%20las%20Hesp%C3%A9rides%2060%2C%20Santa%20Cruz%2C%20Tenerife | North
+
+      DJ Kiko | La Guinda Chill Out, Puerto de la Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/guinda_chillout/reel/Dg73WmKoZpm/ | https://www.google.com/maps/search/?api=1&query=La%20Guinda%20Chill%20Out%2C%20Calle%20Acevi%C3%B1o%2021%2C%20Puerto%20de%20la%20Cruz%2C%20Tenerife | North
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/Dg8FBWNDZ0T/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
@@ -167,6 +165,15 @@ oneOffEvents:
     stylesEs: Salsa, Bachata y Merengue
     url: https://www.instagram.com/salajuanitomascopas/p/DfqQ8O1juMJ/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife
+  - name: Ritmo
+    date: '2027-01-07'
+    location: Tramps, Playa de las Américas
+    region: South
+    address: ""
+    stylesEn: Salsa & Bachata
+    stylesEs: Salsa y Bachata
+    url: https://www.instagram.com/leobailetenerife/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Tramps%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife
   - name: Fiestón SBK
     date: '2027-01-09'
     location: Studio 54 Liceo Taoro, La Orotava
@@ -194,4 +201,4 @@ oneOffEvents:
     stylesEs: Kizomba
     url: https://www.instagram.com/ensalitre_/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=MMDanza%2C%20Calle%20Eduardo%20Zamacois%2015%2C%20Santa%20Cruz%2C%20Tenerife
-lastModified: '2026-12-18T10:48:58.182Z'
+lastModified: '2026-12-18T12:14:49.272Z'
