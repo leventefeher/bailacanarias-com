@@ -1465,7 +1465,7 @@
       "stylesEn": "Salsa & Bachata",
       "stylesEs": "Salsa y Bachata",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Parque%20del%20Gale%C3%B3n%2C%20Adeje%2C%20Tenerife",
-      "url": "https://www.instagram.com/tenerifelatinsocial/reel/DgC3B99NQc0/",
+      "url": "https://www.instagram.com/tenerifelatinsocial/reel/DhGAe5uNY4d/",
       "firstSeen": "2026-10-06",
       "sightings": [
         {
@@ -1545,9 +1545,15 @@
           "weekday": "Monday",
           "postUrl": "https://www.instagram.com/tenerifelatinsocial/reel/Dg0JvuSJnfm/",
           "recordedOn": "2026-12-12"
+        },
+        {
+          "eventDate": "2026-12-21",
+          "weekday": "Monday",
+          "postUrl": "https://www.instagram.com/tenerifelatinsocial/reel/DhGAe5uNY4d/",
+          "recordedOn": "2026-12-19"
         }
       ],
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-21",
       "status": "weekly",
       "weekday": "Monday"
     },
@@ -2464,7 +2470,7 @@
         }
       ],
       "lastSeen": "2026-12-18",
-      "status": "upcoming",
+      "status": "past",
       "weekday": null
     },
     "inauguracionsalagoiter|salagoiter": {
@@ -2736,7 +2742,7 @@
         }
       ],
       "lastSeen": "2026-12-18",
-      "status": "upcoming",
+      "status": "past",
       "weekday": null
     },
     "rutasalsera|plazadebarroso": {

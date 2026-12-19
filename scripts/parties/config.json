@@ -218,6 +218,12 @@
       "url": "https://www.instagram.com/caribelatinbar2026/",
       "addedOn": "2026-12-16",
       "note": "verified: venue Caribe Latin Bar, C.C. San Telmo (Local 11 C), Los Cristianos (bio: salsa, merengue, bachata, reggaetón, cocktails). Mixed use - record only flyers that name salsa/bachata/kizomba. First seen as story mention on bailesocialsbktenerife"
+    },
+    {
+      "handle": "asi.se.goza.fiestas.sbk",
+      "url": "https://www.instagram.com/asi.se.goza.fiestas.sbk/",
+      "addedOn": "2026-12-19",
+      "note": "verified: bio \"ASI SE GOZA (producciones) fiestas y sociales SBK en Tenerife, creadores de KIMBARA, TEMPO'S LATINOS\"; organiser of Kimbara SBK Latin (next 9 Jan). Found in sbkcanary and bailesocialsbktenerife grids"
     }
   ],
   "discovered": [
@@ -1065,6 +1071,14 @@
       "status": "rejected",
       "checkedOn": "2026-12-17",
       "reason": "producer of markets/fairs across Canarias (current: Los Realejos Christmas market); not a dance organiser or venue"
+    },
+    {
+      "handle": "martinviki.1",
+      "seenOn": "guinda_chillout",
+      "firstSeen": "2026-12-19",
+      "status": "rejected",
+      "checkedOn": "2026-12-19",
+      "reason": "personal account (bio: fashion model, Miss belleza San Miguel), not an organiser or venue"
     }
   ],
   "secondarySources": [

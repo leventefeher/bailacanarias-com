@@ -15,7 +15,7 @@ parties:
     eventsRaw: |-
       Martes Salvajes | Salvaje La Tejita, El Médano | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/dr.love_kizombadj/ | https://www.google.com/maps/search/?api=1&query=Salvaje%20La%20Tejita%2C%20Street%20Market%20La%20Tejita%2C%20C.%20Hern%C3%A1n%20Cort%C3%A9s%2029%2C%20El%20M%C3%A9dano%2C%20Tenerife | South
 
-      Tenerife Latin Social | Parque del Galeón, Adeje | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/tenerifelatinsocial/reel/Dg0JvuSJnfm/ | https://www.google.com/maps/search/?api=1&query=Parque%20del%20Gale%C3%B3n%2C%20Adeje%2C%20Tenerife | South
+      Tenerife Latin Social | Parque del Galeón, Adeje | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/tenerifelatinsocial/reel/DhGAe5uNY4d/ | https://www.google.com/maps/search/?api=1&query=Parque%20del%20Gale%C3%B3n%2C%20Adeje%2C%20Tenerife | South
   - dayEn: Wednesday
     dayEs: Miércoles
     eventsRaw: |-
@@ -57,24 +57,6 @@ parties:
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/Dg8FBWNDZ0T/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
-  - name: Latin Party
-    date: '2026-12-18'
-    location: Salvaje La Tejita, El Médano
-    region: South
-    address: Street Market La Tejita, C. Hernán Cortés 29
-    stylesEn: Salsa
-    stylesEs: Salsa
-    url: https://www.instagram.com/salvajelatejita/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Salvaje%20La%20Tejita%2C%20Street%20Market%20La%20Tejita%2C%20C.%20Hern%C3%A1n%20Cort%C3%A9s%2029%2C%20El%20M%C3%A9dano%2C%20Tenerife
-  - name: Ruta Salsera
-    date: '2026-12-18'
-    location: Plaza de la Iglesia, Valle de Guerra
-    region: North
-    address: ""
-    stylesEn: Salsa, Bachata & Merengue
-    stylesEs: Salsa, Bachata y Merengue
-    url: https://www.instagram.com/p/Dgz2UCIiU9h/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Plaza%20de%20la%20Iglesia%2C%20Valle%20de%20Guerra%2C%20Tenerife
   - name: Fiestón Latino SBK
     date: '2026-12-19'
     location: Las Chafiras
@@ -201,4 +183,4 @@ oneOffEvents:
     stylesEs: Kizomba
     url: https://www.instagram.com/ensalitre_/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=MMDanza%2C%20Calle%20Eduardo%20Zamacois%2015%2C%20Santa%20Cruz%2C%20Tenerife
-lastModified: '2026-12-18T12:14:49.272Z'
+lastModified: '2026-12-19T09:28:45.585Z'
