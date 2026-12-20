@@ -1079,6 +1079,22 @@
       "status": "rejected",
       "checkedOn": "2026-12-19",
       "reason": "personal account (bio: fashion model, Miss belleza San Miguel), not an organiser or venue"
+    },
+    {
+      "handle": "nuria.baila.tf",
+      "seenOn": "guaguancoevents_tnfe",
+      "firstSeen": "2026-12-20",
+      "status": "rejected",
+      "checkedOn": "2026-12-20",
+      "reason": "personal dancer account (bio: \"4 minutos, 1 canción, 1 baile\"); co-posts Guaguancó flyers as Nuria Dance, but those events are already covered by guaguancoevents_tnfe"
+    },
+    {
+      "handle": "ilenamaartin._",
+      "seenOn": "asi.se.goza.fiestas.sbk",
+      "firstSeen": "2026-12-20",
+      "status": "rejected",
+      "checkedOn": "2026-12-20",
+      "reason": "personal dancer account (no bio; academy student filmed soloing at La Salsera), not an organiser or venue"
     }
   ],
   "secondarySources": [
