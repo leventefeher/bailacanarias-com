@@ -13,7 +13,7 @@ parties:
   - dayEn: Monday & Tuesday
     dayEs: Lunes y Martes
     eventsRaw: |-
-      Martes Salvajes | Salvaje La Tejita, El Médano | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/dr.love_kizombadj/ | https://www.google.com/maps/search/?api=1&query=Salvaje%20La%20Tejita%2C%20Street%20Market%20La%20Tejita%2C%20C.%20Hern%C3%A1n%20Cort%C3%A9s%2029%2C%20El%20M%C3%A9dano%2C%20Tenerife | South
+      Martes Salvajes | Salvaje La Tejita, El Médano | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/DhLKkJ7Rf4v/ | https://www.google.com/maps/search/?api=1&query=Salvaje%20La%20Tejita%2C%20Street%20Market%20La%20Tejita%2C%20C.%20Hern%C3%A1n%20Cort%C3%A9s%2029%2C%20El%20M%C3%A9dano%2C%20Tenerife | South
 
       Tenerife Latin Social | Parque del Galeón, Adeje | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/tenerifelatinsocial/reel/DhGAe5uNY4d/ | https://www.google.com/maps/search/?api=1&query=Parque%20del%20Gale%C3%B3n%2C%20Adeje%2C%20Tenerife | South
   - dayEn: Wednesday
@@ -23,7 +23,7 @@ parties:
 
       Papacito | Wild Tenerife, Los Cristianos | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/fuegopegao/ | https://www.google.com/maps/search/?api=1&query=Wild%20Tenerife%2C%20CC%20San%20Telmo%2C%20Av.%20La%20Habana%2011%2C%20Los%20Cristianos%2C%20Tenerife | South
 
-      Miércoles SBK | Sala Goiter, El Médano | SBK | SBK | https://www.instagram.com/dondebailoentenerife/reel/DhIOaXAMreE/ | https://www.google.com/maps/search/?api=1&query=Sala%20Goiter%2C%20Avda.%20Jos%C3%A9%20Miguel%20Galv%C3%A1n%20Bello%2C%20Edificio%20Magallanes%206%2C%20Local%209%2C%20El%20M%C3%A9dano%2C%20Tenerife | South
+      Miércoles SBK | Sala Goiter, El Médano | SBK | SBK | https://www.instagram.com/p/DhLEqDqI2vU/ | https://www.google.com/maps/search/?api=1&query=Sala%20Goiter%2C%20Avda.%20Jos%C3%A9%20Miguel%20Galv%C3%A1n%20Bello%2C%20Edificio%20Magallanes%206%2C%20Local%209%2C%20El%20M%C3%A9dano%2C%20Tenerife | South
   - dayEn: Thursday
     dayEs: Jueves
     dayNoteEn: Check Instagram for Thursday events.
@@ -57,24 +57,15 @@ parties:
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/Dg8FBWNDZ0T/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
-  - name: Ruta Salsera
-    date: '2026-12-20'
-    location: Plaza de Barroso, Barroso, La Orotava
+  - name: Fiesta Navideña
+    date: '2026-12-25'
+    location: La Guinda Chill Out, Puerto de la Cruz
     region: North
-    address: TF-21, 9
-    stylesEn: Salsa, Bachata & Merengue
-    stylesEs: Salsa, Bachata y Merengue
-    url: https://www.instagram.com/ruta_salsera/p/DhEYR15CGFK/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Barroso%2C%20TF-21%2C%209%2C%20Barroso%2C%20La%20Orotava%2C%20Tenerife
-  - name: Sundaze
-    date: '2026-12-20'
-    location: C.C. Presidente, Playa de las Américas
-    region: South
-    address: Av. Rafael Puig Lluvina
-    stylesEn: Salsa, Bachata & Kizomba
-    stylesEs: Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/p/DgnQ-SqCAvA/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=C.C.%20Presidente%2C%20Av.%20Rafael%20Puig%20Lluvina%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife
+    address: Calle Aceviño 21
+    stylesEn: Latin
+    stylesEs: Ritmos latinos
+    url: https://www.instagram.com/reel/DhNZVmLIJLl/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=La%20Guinda%20Chill%20Out%2C%20Calle%20Acevi%C3%B1o%2021%2C%20Puerto%20de%20la%20Cruz%2C%20Tenerife
   - name: A Lo Cubano
     date: '2026-12-27'
     location: La Guinda Chill Out, Puerto de la Cruz
@@ -91,7 +82,7 @@ oneOffEvents:
     address: Calle Fernando Arozena Quintero 5
     stylesEn: Merengue, Salsa, Bachata & Kizomba
     stylesEs: Merengue, Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/embrujotenerife/p/Dg2n8-qtMQE/
+    url: https://www.instagram.com/p/DgvV5MktYxJ/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Bali%2C%20Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife
   - name: Fin de Año La Gran Fiesta Latina
     date: '2026-12-31'
@@ -156,4 +147,4 @@ oneOffEvents:
     stylesEs: Salsa y Bachata
     url: https://www.instagram.com/guaguancoevents_tnfe/p/DhKst5hxsG8/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife
-lastModified: '2026-12-20T10:50:27.209Z'
+lastModified: '2026-12-21T13:04:05.697Z'

@@ -1095,6 +1095,14 @@
       "status": "rejected",
       "checkedOn": "2026-12-20",
       "reason": "personal dancer account (no bio; academy student filmed soloing at La Salsera), not an organiser or venue"
+    },
+    {
+      "handle": "j.angelferrer",
+      "seenOn": "leobailetenerife",
+      "firstSeen": "2026-12-21",
+      "status": "rejected",
+      "checkedOn": "2026-12-21",
+      "reason": "reel/video creator (bio: \"Creador de Reels & vídeos\", display name @latidovisual) - same person as rejected latidovisual.oficial, not an organiser"
     }
   ],
   "secondarySources": [
