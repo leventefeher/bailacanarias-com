@@ -1103,6 +1103,30 @@
       "status": "rejected",
       "checkedOn": "2026-12-21",
       "reason": "reel/video creator (bio: \"Creador de Reels & vídeos\", display name @latidovisual) - same person as rejected latidovisual.oficial, not an organiser"
+    },
+    {
+      "handle": "cyn1293",
+      "seenOn": "leobailetenerife",
+      "firstSeen": "2026-12-22",
+      "status": "rejected",
+      "checkedOn": "2026-12-22",
+      "reason": "personal account (bio: nurse, Gran Canaria), not an organiser or venue"
+    },
+    {
+      "handle": "saluddineroyhormonas",
+      "seenOn": "guinda_chillout",
+      "firstSeen": "2026-12-22",
+      "status": "rejected",
+      "checkedOn": "2026-12-22",
+      "reason": "podcast account (Salud, Dinero y Hormonas); live recordings, not dance events"
+    },
+    {
+      "handle": "fiestasdelascuevecitas",
+      "seenOn": "ruta_salsera",
+      "firstSeen": "2026-12-22",
+      "status": "rejected",
+      "checkedOn": "2026-12-22",
+      "reason": "village fiestas account for Las Cuevecitas, Candelaria (general fiestas, verbenas, lunches); its one salsa date came through ruta_salsera, which is already a source"
     }
   ],
   "secondarySources": [
