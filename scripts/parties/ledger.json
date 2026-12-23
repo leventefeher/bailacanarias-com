@@ -2821,10 +2821,16 @@
           "weekday": "Wednesday",
           "postUrl": "https://www.instagram.com/stories/bailesocialsbktenerife/4052924232389347683/",
           "recordedOn": "2026-12-16"
+        },
+        {
+          "eventDate": "2026-12-23",
+          "weekday": "Wednesday",
+          "postUrl": "https://www.instagram.com/stories/caribelatinbar2026/",
+          "recordedOn": "2026-12-23"
         }
       ],
-      "lastSeen": "2026-12-16",
-      "status": "past",
+      "lastSeen": "2026-12-23",
+      "status": "upcoming",
       "weekday": null
     },
     "salsaton|salajuanitocopas": {

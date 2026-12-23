@@ -57,6 +57,15 @@ parties:
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/bambuloungetfe/p/DhN0zr3DfIP/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
+  - name: Salsa y Bachata
+    date: '2026-12-23'
+    location: Caribe Latin Bar, Los Cristianos
+    region: South
+    address: C.C. San Telmo, Local 11 C
+    stylesEn: Salsa & Bachata
+    stylesEs: Salsa y Bachata
+    url: https://www.instagram.com/caribelatinbar2026/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Caribe%20Latin%20Bar%2C%20C.C.%20San%20Telmo%2C%20Local%2011%20C%2C%20Los%20Cristianos%2C%20Tenerife
   - name: Fiesta Navideña
     date: '2026-12-25'
     location: La Guinda Chill Out, Puerto de la Cruz
@@ -165,4 +174,4 @@ oneOffEvents:
     stylesEs: Salsa y Bachata
     url: https://www.instagram.com/guaguancoevents_tnfe/p/DhKst5hxsG8/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife
-lastModified: '2026-12-22T11:13:02.440Z'
+lastModified: '2026-12-23T09:16:41.408Z'

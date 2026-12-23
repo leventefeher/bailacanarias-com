@@ -224,6 +224,12 @@
       "url": "https://www.instagram.com/asi.se.goza.fiestas.sbk/",
       "addedOn": "2026-12-19",
       "note": "verified: bio \"ASI SE GOZA (producciones) fiestas y sociales SBK en Tenerife, creadores de KIMBARA, TEMPO'S LATINOS\"; organiser of Kimbara SBK Latin (next 9 Jan). Found in sbkcanary and bailesocialsbktenerife grids"
+    },
+    {
+      "handle": "goiterbar",
+      "url": "https://www.instagram.com/goiterbar/",
+      "addedOn": "2026-12-23",
+      "note": "verified: venue account of Goiter Bar de Copas / Sala Goiter, El Médano, which hosts the free Wednesday Miércoles SBK night; posts its flyers (12 Dec, with Nuria) and is tagged on richydj_ and dondebailoentenerife posts. No bio; posts rarely"
     }
   ],
   "discovered": [
@@ -1127,6 +1133,28 @@
       "status": "rejected",
       "checkedOn": "2026-12-22",
       "reason": "village fiestas account for Las Cuevecitas, Candelaria (general fiestas, verbenas, lunches); its one salsa date came through ruta_salsera, which is already a source"
+    },
+    {
+      "handle": "thesaragonz",
+      "seenOn": "zoukcanaryislands",
+      "firstSeen": "2026-12-23",
+      "status": "rejected",
+      "checkedOn": "2026-12-23",
+      "reason": "personal account of a zouk dancer / yoga business (bio), not an event organiser"
+    },
+    {
+      "handle": "susanepr",
+      "seenOn": "leobailetenerife",
+      "firstSeen": "2026-12-23",
+      "status": "rejected",
+      "checkedOn": "2026-12-23",
+      "reason": "personal account, not an event organiser"
+    },
+    {
+      "handle": "bailandojuntos_sbk_tenerife",
+      "seenOn": "guaguancoevents_tnfe",
+      "firstSeen": "2026-12-23",
+      "status": "unverified"
     }
   ],
   "secondarySources": [
