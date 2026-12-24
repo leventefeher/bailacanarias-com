@@ -230,6 +230,18 @@
       "url": "https://www.instagram.com/goiterbar/",
       "addedOn": "2026-12-23",
       "note": "verified: venue account of Goiter Bar de Copas / Sala Goiter, El Médano, which hosts the free Wednesday Miércoles SBK night; posts its flyers (12 Dec, with Nuria) and is tagged on richydj_ and dondebailoentenerife posts. No bio; posts rarely"
+    },
+    {
+      "handle": "bailandojuntos_sbk_tenerife",
+      "url": "https://www.instagram.com/bailandojuntos_sbk_tenerife/",
+      "addedOn": "2026-12-24",
+      "note": "verified: Tenerife SBK event aggregator (bio: \"queremos que sepas donde puedes bailar SBK en Tenerife\"); reshares other organisers' dated flyers in its stories and keeps monthly event highlights. Grid is mostly tagged reels"
+    },
+    {
+      "handle": "la.pepa.food.market",
+      "url": "https://www.instagram.com/la.pepa.food.market/",
+      "addedOn": "2026-12-24",
+      "note": "verified: venue La Pepa Food Market, Av. San Francisco 6, Los Cristianos; hosts Fiesta Latina with DJ Pierre on announced dates. Mixed use (rock, flamenco, pop) - record only nights that name salsa/bachata/kizomba. Posts a monthly programme"
     }
   ],
   "discovered": [
@@ -1151,9 +1163,16 @@
       "reason": "personal account, not an event organiser"
     },
     {
-      "handle": "bailandojuntos_sbk_tenerife",
-      "seenOn": "guaguancoevents_tnfe",
-      "firstSeen": "2026-12-23",
+      "handle": "zoukiestenerife",
+      "seenOn": "zoukcanaryislands",
+      "firstSeen": "2026-12-24",
+      "status": "unverified",
+      "note": "opened 2026-12-24: new community account (39 followers) of the Tenerife zouk group; no dated event flyers yet - recheck"
+    },
+    {
+      "handle": "lagomerabaila_oficial",
+      "seenOn": "bailandojuntos_sbk_tenerife",
+      "firstSeen": "2026-12-24",
       "status": "unverified"
     }
   ],

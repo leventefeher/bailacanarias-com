@@ -24,6 +24,8 @@ parties:
       Papacito | Wild Tenerife, Los Cristianos | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/fuegopegao/ | https://www.google.com/maps/search/?api=1&query=Wild%20Tenerife%2C%20CC%20San%20Telmo%2C%20Av.%20La%20Habana%2011%2C%20Los%20Cristianos%2C%20Tenerife | South
 
       Miércoles SBK | Sala Goiter, El Médano | SBK | SBK | https://www.instagram.com/p/DhLEqDqI2vU/ | https://www.google.com/maps/search/?api=1&query=Sala%20Goiter%2C%20Avda.%20Jos%C3%A9%20Miguel%20Galv%C3%A1n%20Bello%2C%20Edificio%20Magallanes%206%2C%20Local%209%2C%20El%20M%C3%A9dano%2C%20Tenerife | South
+
+      Salsa y Bachata | Caribe Latin Bar, Los Cristianos | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/caribelatinbar2026/ | https://www.google.com/maps/search/?api=1&query=Caribe%20Latin%20Bar%2C%20C.C.%20San%20Telmo%2C%20Local%2011%20C%2C%20Los%20Cristianos%2C%20Tenerife | South
   - dayEn: Thursday
     dayEs: Jueves
     dayNoteEn: Check Instagram for Thursday events.
@@ -37,7 +39,7 @@ parties:
   - dayEn: Friday
     dayEs: Viernes
     eventsRaw: |-
-      Rumbatón | Sala Juanito + Copas, La Laguna | Salsa, Bachata & Merengue | Salsa, Bachata y Merengue | https://www.instagram.com/p/Dg6CPjXN8tk/ | https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife | North
+      Rumbatón | Sala Juanito + Copas, La Laguna | Salsa, Bachata & Merengue | Salsa, Bachata y Merengue | https://www.instagram.com/p/DhTOCEKO75l/ | https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife | North
 
       Fiesta Latina | Xanadú Restaurante, Guargacho | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/dondebailoentenerife/ | https://www.google.com/maps/search/?api=1&query=Xanad%C3%BA%20Restaurante%2C%20Guargacho%2C%20Tenerife | South
 
@@ -57,15 +59,6 @@ parties:
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/bambuloungetfe/p/DhN0zr3DfIP/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
-  - name: Salsa y Bachata
-    date: '2026-12-23'
-    location: Caribe Latin Bar, Los Cristianos
-    region: South
-    address: C.C. San Telmo, Local 11 C
-    stylesEn: Salsa & Bachata
-    stylesEs: Salsa y Bachata
-    url: https://www.instagram.com/caribelatinbar2026/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Caribe%20Latin%20Bar%2C%20C.C.%20San%20Telmo%2C%20Local%2011%20C%2C%20Los%20Cristianos%2C%20Tenerife
   - name: Fiesta Navideña
     date: '2026-12-25'
     location: La Guinda Chill Out, Puerto de la Cruz
@@ -93,6 +86,15 @@ oneOffEvents:
     stylesEs: Timba, Salsa y Reparto
     url: https://www.instagram.com/p/Dgp3zbdoiRC/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=La%20Guinda%20Chill%20Out%2C%20Calle%20Acevi%C3%B1o%2021%2C%20Puerto%20de%20la%20Cruz%2C%20Tenerife
+  - name: Fiesta Latina
+    date: '2026-12-27'
+    location: La Pepa Food Market, Los Cristianos
+    region: South
+    address: Av. San Francisco 6
+    stylesEn: Salsa, Bachata & Kizomba
+    stylesEs: Salsa, Bachata y Kizomba
+    url: https://www.instagram.com/p/DghWkF3xSVM/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=La%20Pepa%20Food%20Market%2C%20Av.%20San%20Francisco%206%2C%20Los%20Cristianos%2C%20Tenerife
   - name: Salvajeo SBK
     date: '2026-12-27'
     location: Salvaje La Tejita, El Médano
@@ -174,4 +176,4 @@ oneOffEvents:
     stylesEs: Salsa y Bachata
     url: https://www.instagram.com/guaguancoevents_tnfe/p/DhKst5hxsG8/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife
-lastModified: '2026-12-23T09:16:41.408Z'
+lastModified: '2026-12-24T09:20:29.796Z'

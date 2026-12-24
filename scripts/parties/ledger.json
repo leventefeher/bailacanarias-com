@@ -436,7 +436,7 @@
       "stylesEn": "Salsa, Bachata & Merengue",
       "stylesEs": "Salsa, Bachata y Merengue",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/salajuanitomascopas/p/DhC-J7HjRsI/",
+      "url": "https://www.instagram.com/salajuanitomascopas/",
       "firstSeen": "2026-09-23",
       "sightings": [
         {
@@ -540,9 +540,15 @@
           "weekday": "Friday",
           "postUrl": "https://www.instagram.com/p/Dg6CPjXN8tk/",
           "recordedOn": "2026-12-16"
+        },
+        {
+          "eventDate": "2026-12-26",
+          "weekday": "Saturday",
+          "postUrl": "https://www.instagram.com/p/DhTOCEKO75l/",
+          "recordedOn": "2026-12-24"
         }
       ],
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-26",
       "status": "weekly",
       "weekday": "Friday"
     },
@@ -1335,7 +1341,7 @@
       "stylesEn": "Salsa, Bachata & Kizomba",
       "stylesEs": "Salsa, Bachata y Kizomba",
       "mapsUrl": "",
-      "url": "https://eventoenlista.com/index.php?q=inscripcion&evento=b9e1548e-fa1e-11f1-8d08-ac1f6bb3e906",
+      "url": "https://www.instagram.com/bambuloungetfe/",
       "firstSeen": "2026-09-30",
       "sightings": [
         {
@@ -1770,9 +1776,15 @@
           "weekday": "Friday",
           "postUrl": "https://www.instagram.com/stories/bailesocialsbktenerife/4052926932094822955/",
           "recordedOn": "2026-12-16"
+        },
+        {
+          "eventDate": "2026-12-25",
+          "weekday": "Friday",
+          "postUrl": "https://www.instagram.com/stories/bailandojuntos_sbk_tenerife/4058618441358186700/",
+          "recordedOn": "2026-12-24"
         }
       ],
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-25",
       "declaredRecurring": true,
       "status": "weekly",
       "weekday": "Friday"
@@ -1844,7 +1856,7 @@
       "stylesEn": "Timba, Salsa & Reparto",
       "stylesEs": "Timba, Salsa y Reparto",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/reel/DhNZ7eWIqTF/",
+      "url": "https://www.instagram.com/alocubano.tf/",
       "firstSeen": "2026-10-12",
       "sightings": [
         {
@@ -2444,11 +2456,11 @@
       "venue": "La Pepa Food Market",
       "area": "Los Cristianos",
       "region": "South",
-      "address": "",
+      "address": "Av. San Francisco 6",
       "stylesEn": "Salsa, Bachata & Kizomba",
       "stylesEs": "Salsa, Bachata y Kizomba",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/richydj_/p/Dg9vzLHsqzi/",
+      "url": "https://www.instagram.com/la.pepa.food.market/",
       "firstSeen": "2026-11-17",
       "sightings": [
         {
@@ -2474,10 +2486,16 @@
           "weekday": "Wednesday",
           "postUrl": "https://www.instagram.com/p/Dg9vzLHsqzi/",
           "recordedOn": "2026-12-16"
+        },
+        {
+          "eventDate": "2026-12-27",
+          "weekday": "Sunday",
+          "postUrl": "https://www.instagram.com/p/DghWkF3xSVM/",
+          "recordedOn": "2026-12-24"
         }
       ],
-      "lastSeen": "2026-12-16",
-      "status": "past",
+      "lastSeen": "2026-12-27",
+      "status": "upcoming",
       "weekday": null
     },
     "latinparty|salvajelatejita": {
@@ -2830,8 +2848,9 @@
         }
       ],
       "lastSeen": "2026-12-23",
-      "status": "upcoming",
-      "weekday": null
+      "status": "weekly",
+      "weekday": "Wednesday",
+      "declaredRecurring": true
     },
     "salsaton|salajuanitocopas": {
       "name": "Salsatón",
@@ -2961,7 +2980,7 @@
       "stylesEn": "Latin",
       "stylesEs": "Ritmos latinos",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/reel/DhNZVmLIJLl/",
+      "url": "https://www.instagram.com/guinda_chillout/",
       "firstSeen": "2026-12-21",
       "sightings": [
         {
