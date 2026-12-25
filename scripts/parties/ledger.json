@@ -1297,11 +1297,17 @@
           "weekday": "Friday",
           "postUrl": "https://www.instagram.com/stories/bailesocialsbktenerife/4048947739501928420/",
           "recordedOn": "2026-12-10"
+        },
+        {
+          "eventDate": "2026-12-25",
+          "weekday": "Friday",
+          "postUrl": "https://www.instagram.com/stories/dondebailoentenerife/4059267615199189048/",
+          "recordedOn": "2026-12-25"
         }
       ],
-      "lastSeen": "2026-12-11",
-      "status": "weekly",
-      "weekday": "Friday"
+      "lastSeen": "2026-12-25",
+      "status": "upcoming",
+      "weekday": null
     },
     "embrujo|": {
       "name": "Embrujo",
@@ -1489,13 +1495,13 @@
     "tenerifelatinsocial|": {
       "name": "Tenerife Latin Social",
       "venue": "",
-      "area": "Parque del Galeón, Adeje",
+      "area": "Paseo de la playa, Hotel Gran Arona, Los Cristianos",
       "region": "South",
       "address": "",
       "stylesEn": "Salsa & Bachata",
       "stylesEs": "Salsa y Bachata",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Parque%20del%20Gale%C3%B3n%2C%20Adeje%2C%20Tenerife",
-      "url": "https://www.instagram.com/tenerifelatinsocial/reel/DhGAe5uNY4d/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Gran%20Arona%2C%20Los%20Cristianos%2C%20Tenerife",
+      "url": "https://www.instagram.com/tenerifelatinsocial/reel/DhWM_kDBmUY/",
       "firstSeen": "2026-10-06",
       "sightings": [
         {
@@ -1581,9 +1587,15 @@
           "weekday": "Monday",
           "postUrl": "https://www.instagram.com/tenerifelatinsocial/reel/DhGAe5uNY4d/",
           "recordedOn": "2026-12-19"
+        },
+        {
+          "eventDate": "2026-12-28",
+          "weekday": "Monday",
+          "postUrl": "https://www.instagram.com/tenerifelatinsocial/reel/DhWM_kDBmUY/",
+          "recordedOn": "2026-12-25"
         }
       ],
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "status": "weekly",
       "weekday": "Monday"
     },
@@ -2892,10 +2904,16 @@
           "weekday": "Thursday",
           "postUrl": "https://www.instagram.com/stories/caribelatinbar2026/4054309559009067172/",
           "recordedOn": "2026-12-18"
+        },
+        {
+          "eventDate": "2026-12-24",
+          "weekday": "Thursday",
+          "postUrl": "https://www.instagram.com/stories/caribelatinbar2026/",
+          "recordedOn": "2026-12-25"
         }
       ],
       "declaredRecurring": true,
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-24",
       "status": "weekly",
       "weekday": "Thursday"
     },
@@ -2991,6 +3009,29 @@
         }
       ],
       "lastSeen": "2026-12-25",
+      "status": "upcoming",
+      "weekday": null
+    },
+    "rutasalsera|plazadelaconstitucion": {
+      "name": "Ruta Salsera",
+      "venue": "Plaza de la Constitución",
+      "area": "La Orotava",
+      "region": "North",
+      "address": "",
+      "stylesEn": "Salsa, Bachata & Merengue",
+      "stylesEs": "Salsa, Bachata y Merengue",
+      "mapsUrl": "",
+      "url": "https://www.facebook.com/photo/?fbid=10240899065306686",
+      "firstSeen": "2026-12-25",
+      "sightings": [
+        {
+          "eventDate": "2027-01-03",
+          "weekday": "Sunday",
+          "postUrl": "https://www.facebook.com/photo/?fbid=10240899065306686",
+          "recordedOn": "2026-12-25"
+        }
+      ],
+      "lastSeen": "2027-01-03",
       "status": "upcoming",
       "weekday": null
     }

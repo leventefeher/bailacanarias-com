@@ -1173,6 +1173,22 @@
       "handle": "lagomerabaila_oficial",
       "seenOn": "bailandojuntos_sbk_tenerife",
       "firstSeen": "2026-12-24",
+      "status": "rejected",
+      "checkedOn": "2026-12-25",
+      "reason": "dance classes on La Gomera (bio), not a Tenerife event organiser"
+    },
+    {
+      "handle": "elritualgolden",
+      "seenOn": "lamoviesocialclub",
+      "firstSeen": "2026-12-25",
+      "status": "rejected",
+      "checkedOn": "2026-12-25",
+      "reason": "tardeo party brand at La Movie Social Club (DJ sets, themed parties); no salsa/bachata/kizomba in bio or posts"
+    },
+    {
+      "handle": "dianameirino",
+      "seenOn": "la.pepa.food.market",
+      "firstSeen": "2026-12-25",
       "status": "unverified"
     }
   ],

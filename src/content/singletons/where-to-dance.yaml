@@ -15,7 +15,7 @@ parties:
     eventsRaw: |-
       Martes Salvajes | Salvaje La Tejita, El Médano | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/DhLKkJ7Rf4v/ | https://www.google.com/maps/search/?api=1&query=Salvaje%20La%20Tejita%2C%20Street%20Market%20La%20Tejita%2C%20C.%20Hern%C3%A1n%20Cort%C3%A9s%2029%2C%20El%20M%C3%A9dano%2C%20Tenerife | South
 
-      Tenerife Latin Social | Parque del Galeón, Adeje | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/tenerifelatinsocial/reel/DhGAe5uNY4d/ | https://www.google.com/maps/search/?api=1&query=Parque%20del%20Gale%C3%B3n%2C%20Adeje%2C%20Tenerife | South
+      Tenerife Latin Social | Paseo de la playa, Hotel Gran Arona, Los Cristianos | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/tenerifelatinsocial/reel/DhWM_kDBmUY/ | https://www.google.com/maps/search/?api=1&query=Hotel%20Gran%20Arona%2C%20Los%20Cristianos%2C%20Tenerife | South
   - dayEn: Wednesday
     dayEs: Miércoles
     eventsRaw: |-
@@ -41,8 +41,6 @@ parties:
     eventsRaw: |-
       Rumbatón | Sala Juanito + Copas, La Laguna | Salsa, Bachata & Merengue | Salsa, Bachata y Merengue | https://www.instagram.com/p/DhTOCEKO75l/ | https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife | North
 
-      Fiesta Latina | Xanadú Restaurante, Guargacho | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/dondebailoentenerife/ | https://www.google.com/maps/search/?api=1&query=Xanad%C3%BA%20Restaurante%2C%20Guargacho%2C%20Tenerife | South
-
       Fusión Latina | Montaña Roja 2, Las Chafiras | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/sbkcanary/p/Dgc3WDjNmzM/ | https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife | South
 
       Bailongos Social | Palapa Beach Club, Playa de las Américas | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/maxxsalsatenerife/ | https://www.google.com/maps/search/?api=1&query=Palapa%20Beach%20Club%2C%20Playa%20del%20Camis%C3%B3n%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife | South
@@ -59,6 +57,15 @@ parties:
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/bambuloungetfe/p/DhN0zr3DfIP/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
+  - name: Fiesta Latina
+    date: '2026-12-25'
+    location: Xanadú Restaurante, Guargacho
+    region: South
+    address: ""
+    stylesEn: Salsa, Bachata & Kizomba
+    stylesEs: Salsa, Bachata y Kizomba
+    url: https://www.instagram.com/dondebailoentenerife/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Xanad%C3%BA%20Restaurante%2C%20Guargacho%2C%20Tenerife
   - name: Fiesta Navideña
     date: '2026-12-25'
     location: La Guinda Chill Out, Puerto de la Cruz
@@ -131,6 +138,15 @@ oneOffEvents:
     stylesEs: Salsa, Bachata y Merengue
     url: https://www.instagram.com/salajuanitomascopas/p/DfqQ8O1juMJ/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife
+  - name: Ruta Salsera
+    date: '2027-01-03'
+    location: Plaza de la Constitución, La Orotava
+    region: North
+    address: ""
+    stylesEn: Salsa, Bachata & Merengue
+    stylesEs: Salsa, Bachata y Merengue
+    url: https://www.facebook.com/photo/?fbid=10240899065306686
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Plaza%20de%20la%20Constituci%C3%B3n%2C%20La%20Orotava%2C%20Tenerife
   - name: Ritmo
     date: '2027-01-07'
     location: Tramps, Playa de las Américas
@@ -176,4 +192,4 @@ oneOffEvents:
     stylesEs: Salsa y Bachata
     url: https://www.instagram.com/guaguancoevents_tnfe/p/DhKst5hxsG8/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife
-lastModified: '2026-12-24T09:20:29.796Z'
+lastModified: '2026-12-25T09:23:28.052Z'
