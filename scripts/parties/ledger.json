@@ -1306,7 +1306,7 @@
         }
       ],
       "lastSeen": "2026-12-25",
-      "status": "upcoming",
+      "status": "past",
       "weekday": null
     },
     "embrujo|": {
@@ -2666,10 +2666,16 @@
           "weekday": "Wednesday",
           "postUrl": "https://www.instagram.com/stories/richydj_/",
           "recordedOn": "2026-12-18"
+        },
+        {
+          "eventDate": "2026-12-30",
+          "weekday": "Wednesday",
+          "postUrl": "https://www.instagram.com/stories/dondebailoentenerife/4060037727590211504/",
+          "recordedOn": "2026-12-26"
         }
       ],
       "declaredRecurring": true,
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-30",
       "status": "weekly",
       "weekday": "Wednesday"
     },
@@ -3009,7 +3015,7 @@
         }
       ],
       "lastSeen": "2026-12-25",
-      "status": "upcoming",
+      "status": "past",
       "weekday": null
     },
     "rutasalsera|plazadelaconstitucion": {

@@ -57,24 +57,6 @@ parties:
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/bambuloungetfe/p/DhN0zr3DfIP/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
-  - name: Fiesta Latina
-    date: '2026-12-25'
-    location: Xanadú Restaurante, Guargacho
-    region: South
-    address: ""
-    stylesEn: Salsa, Bachata & Kizomba
-    stylesEs: Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/dondebailoentenerife/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Xanad%C3%BA%20Restaurante%2C%20Guargacho%2C%20Tenerife
-  - name: Fiesta Navideña
-    date: '2026-12-25'
-    location: La Guinda Chill Out, Puerto de la Cruz
-    region: North
-    address: Calle Aceviño 21
-    stylesEn: Latin
-    stylesEs: Ritmos latinos
-    url: https://www.instagram.com/reel/DhNZVmLIJLl/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=La%20Guinda%20Chill%20Out%2C%20Calle%20Acevi%C3%B1o%2021%2C%20Puerto%20de%20la%20Cruz%2C%20Tenerife
   - name: Sabroso Latino
     date: '2026-12-26'
     location: Montaña Roja 2, Las Chafiras
@@ -192,4 +174,4 @@ oneOffEvents:
     stylesEs: Salsa y Bachata
     url: https://www.instagram.com/guaguancoevents_tnfe/p/DhKst5hxsG8/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife
-lastModified: '2026-12-25T09:23:28.052Z'
+lastModified: '2026-12-26T09:20:02.122Z'

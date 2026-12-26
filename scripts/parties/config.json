@@ -242,6 +242,12 @@
       "url": "https://www.instagram.com/la.pepa.food.market/",
       "addedOn": "2026-12-24",
       "note": "verified: venue La Pepa Food Market, Av. San Francisco 6, Los Cristianos; hosts Fiesta Latina with DJ Pierre on announced dates. Mixed use (rock, flamenco, pop) - record only nights that name salsa/bachata/kizomba. Posts a monthly programme"
+    },
+    {
+      "handle": "asador_xanadu",
+      "url": "https://www.instagram.com/asador_xanadu/",
+      "addedOn": "2026-12-26",
+      "note": "verified: venue Asador Canario Xanadú / Xanadú Restaurante, Guargacho, which hosts the Fiesta Latina nights with DJ Carlos Linkar and Pierre (last 25 Dec). Mixed use - grid is mostly restaurant and menu posts, so record only nights that name salsa/bachata/kizomba. Closed 29-30 Dec 2026"
     }
   ],
   "discovered": [
@@ -1167,7 +1173,7 @@
       "seenOn": "zoukcanaryislands",
       "firstSeen": "2026-12-24",
       "status": "unverified",
-      "note": "opened 2026-12-24: new community account (39 followers) of the Tenerife zouk group; no dated event flyers yet - recheck"
+      "note": "opened 2026-12-24 and 2026-12-26: new community account (42 followers) of the Tenerife zouk group; grid is class/social reels, still no dated event flyers - recheck when it posts one"
     },
     {
       "handle": "lagomerabaila_oficial",
@@ -1189,7 +1195,17 @@
       "handle": "dianameirino",
       "seenOn": "la.pepa.food.market",
       "firstSeen": "2026-12-25",
-      "status": "unverified"
+      "status": "rejected",
+      "checkedOn": "2026-12-26",
+      "reason": "singer, songwriter and vocal coach (bio), not a dance event organiser"
+    },
+    {
+      "handle": "juan_ma_cabrera7",
+      "seenOn": "dondebailoentenerife",
+      "firstSeen": "2026-12-26",
+      "status": "rejected",
+      "checkedOn": "2026-12-26",
+      "reason": "private personal account (no bio); its flyer for the 30 Dec Miércoles SBK at Goiter was reshared by dondebailoentenerife"
     }
   ],
   "secondarySources": [
