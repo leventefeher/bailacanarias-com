@@ -1173,7 +1173,7 @@
       "seenOn": "zoukcanaryislands",
       "firstSeen": "2026-12-24",
       "status": "unverified",
-      "note": "opened 2026-12-24 and 2026-12-26: new community account (42 followers) of the Tenerife zouk group; grid is class/social reels, still no dated event flyers - recheck when it posts one"
+      "note": "opened 2026-12-24, 2026-12-26 and 2026-12-28: new community account (42 followers) of the Tenerife zouk group; grid is class/social reels, still no dated event flyers - recheck when it posts one"
     },
     {
       "handle": "lagomerabaila_oficial",
@@ -1206,6 +1206,22 @@
       "status": "rejected",
       "checkedOn": "2026-12-26",
       "reason": "private personal account (no bio); its flyer for the 30 Dec Miércoles SBK at Goiter was reshared by dondebailoentenerife"
+    },
+    {
+      "handle": "fanny_mujica_hdez",
+      "seenOn": "bailandojuntos_sbk_tenerife",
+      "firstSeen": "2026-12-28",
+      "status": "rejected",
+      "checkedOn": "2026-12-28",
+      "reason": "dancer/teacher, founder of Eywa Dance (bio); grid is festival and workshop appearances. Runs the 8M Mes de la Mujer workshop weekend, 12-14 March 2027 (no venue on the flyer yet)"
+    },
+    {
+      "handle": "dj.aguadecoco",
+      "seenOn": "zoukiestenerife",
+      "firstSeen": "2026-12-28",
+      "status": "rejected",
+      "checkedOn": "2026-12-28",
+      "reason": "personal account of a zouk DJ/dancer, founder of zoukcanaryislands, which is already a source"
     }
   ],
   "secondarySources": [
