@@ -1513,7 +1513,7 @@
       "stylesEn": "Salsa & Bachata",
       "stylesEs": "Salsa y Bachata",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Gran%20Arona%2C%20Los%20Cristianos%2C%20Tenerife",
-      "url": "https://www.instagram.com/tenerifelatinsocial/reel/DhWM_kDBmUY/",
+      "url": "https://www.instagram.com/tenerifelatinsocial/",
       "firstSeen": "2026-10-06",
       "sightings": [
         {
@@ -1605,9 +1605,15 @@
           "weekday": "Monday",
           "postUrl": "https://www.instagram.com/tenerifelatinsocial/reel/DhWM_kDBmUY/",
           "recordedOn": "2026-12-25"
+        },
+        {
+          "eventDate": "2027-01-04",
+          "weekday": "Monday",
+          "postUrl": "https://www.instagram.com/tenerifelatinsocial/p/Dhgpw_InudG/",
+          "recordedOn": "2026-12-29"
         }
       ],
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2027-01-04",
       "status": "weekly",
       "weekday": "Monday"
     },
@@ -1865,10 +1871,16 @@
           "weekday": "Sunday",
           "postUrl": "https://www.instagram.com/stories/salvajelatejita/4057344695804989238/",
           "recordedOn": "2026-12-22"
+        },
+        {
+          "eventDate": "2027-01-02",
+          "weekday": "Saturday",
+          "postUrl": "https://www.instagram.com/stories/salvajelatejita/4062714356384206899/",
+          "recordedOn": "2026-12-29"
         }
       ],
-      "lastSeen": "2026-12-27",
-      "status": "past",
+      "lastSeen": "2027-01-02",
+      "status": "upcoming",
       "weekday": null
     },
     "alocubano|laguindachillout": {
@@ -2241,7 +2253,7 @@
       "stylesEn": "Salsa, Bachata & Kizomba",
       "stylesEs": "Salsa, Bachata y Kizomba",
       "mapsUrl": "",
-      "url": "https://eventoenlista.com/index.php?q=inscripcion&evento=ca6c2ad1-d77c-11f1-887e-ac1f6bb3e906",
+      "url": "https://www.instagram.com/fieston_sbk_canarias/",
       "firstSeen": "2026-11-03",
       "sightings": [
         {
@@ -2249,10 +2261,16 @@
           "weekday": "Saturday",
           "postUrl": "https://www.instagram.com/stories/dondebailoentenerife/4021608791552041566/",
           "recordedOn": "2026-11-03"
+        },
+        {
+          "eventDate": "2027-01-09",
+          "weekday": "Saturday",
+          "postUrl": "https://www.instagram.com/stories/fieston_sbk_canarias/4062278943900165728/",
+          "recordedOn": "2026-12-29"
         }
       ],
-      "lastSeen": "2026-11-28",
-      "status": "past",
+      "lastSeen": "2027-01-09",
+      "status": "upcoming",
       "weekday": null
     },
     "findeanolagranfiestalatina|montanaroja2": {
@@ -2881,9 +2899,15 @@
           "weekday": "Wednesday",
           "postUrl": "https://www.instagram.com/stories/caribelatinbar2026/",
           "recordedOn": "2026-12-23"
+        },
+        {
+          "eventDate": "2026-12-30",
+          "weekday": "Wednesday",
+          "postUrl": "https://www.instagram.com/stories/bailandojuntos_sbk_tenerife/4062449931124862543/",
+          "recordedOn": "2026-12-29"
         }
       ],
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-30",
       "status": "weekly",
       "weekday": "Wednesday",
       "declaredRecurring": true

@@ -248,6 +248,12 @@
       "url": "https://www.instagram.com/asador_xanadu/",
       "addedOn": "2026-12-26",
       "note": "verified: venue Asador Canario Xanadú / Xanadú Restaurante, Guargacho, which hosts the Fiesta Latina nights with DJ Carlos Linkar and Pierre (last 25 Dec). Mixed use - grid is mostly restaurant and menu posts, so record only nights that name salsa/bachata/kizomba. Closed 29-30 Dec 2026"
+    },
+    {
+      "handle": "kizombacanarias",
+      "url": "https://www.instagram.com/kizombacanarias/",
+      "addedOn": "2026-12-29",
+      "note": "verified: kizomba event aggregator (bio: \"Toda la información de eventos, clases y talleres de Kizomba en Canarias\"). Grid is mostly tagged class reels and Gran Canaria flyers - filter to Tenerife events only and skip classes. First seen tagged on chavy_kizomba"
     }
   ],
   "discovered": [
@@ -1222,6 +1228,67 @@
       "status": "rejected",
       "checkedOn": "2026-12-28",
       "reason": "personal account of a zouk DJ/dancer, founder of zoukcanaryislands, which is already a source"
+    },
+    {
+      "handle": "kizterete_",
+      "seenOn": "chavy_kizomba",
+      "firstSeen": "2026-12-29",
+      "status": "rejected",
+      "checkedOn": "2026-12-29",
+      "reason": "small kizomba community page (4 posts, none recent), no event flyers"
+    },
+    {
+      "handle": "canary.dance",
+      "seenOn": "ensalitre_",
+      "firstSeen": "2026-12-29",
+      "status": "rejected",
+      "checkedOn": "2026-12-29",
+      "reason": "general dance platform (heels, theatre galas, studio reels), not an SBK event organiser"
+    },
+    {
+      "handle": "glamourkizomba",
+      "seenOn": "kizombacanarias",
+      "firstSeen": "2026-12-29",
+      "status": "unverified",
+      "note": "likely organiser of Glamour Kizomba, already on the page for 16 Jan - check first"
+    },
+    {
+      "handle": "tenerifelatinlovers",
+      "seenOn": "ensalitre_",
+      "firstSeen": "2026-12-29",
+      "status": "unverified"
+    },
+    {
+      "handle": "mambox_fl",
+      "seenOn": "ruta_salsera",
+      "firstSeen": "2026-12-29",
+      "status": "unverified"
+    },
+    {
+      "handle": "donantesderumba",
+      "seenOn": "ruta_salsera",
+      "firstSeen": "2026-12-29",
+      "status": "unverified"
+    },
+    {
+      "handle": "mi.ginga",
+      "seenOn": "kizombacanarias",
+      "firstSeen": "2026-12-29",
+      "status": "unverified",
+      "note": "posts are located in Gran Canaria"
+    },
+    {
+      "handle": "kizombada_gran_canaria",
+      "seenOn": "kizombacanarias",
+      "firstSeen": "2026-12-29",
+      "status": "unverified",
+      "note": "name suggests Gran Canaria only"
+    },
+    {
+      "handle": "albit.a",
+      "seenOn": "kizombacanarias",
+      "firstSeen": "2026-12-29",
+      "status": "unverified"
     }
   ],
   "secondarySources": [

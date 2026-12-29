@@ -15,7 +15,7 @@ parties:
     eventsRaw: |-
       Martes Salvajes | Salvaje La Tejita, El Médano | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/p/DhLKkJ7Rf4v/ | https://www.google.com/maps/search/?api=1&query=Salvaje%20La%20Tejita%2C%20Street%20Market%20La%20Tejita%2C%20C.%20Hern%C3%A1n%20Cort%C3%A9s%2029%2C%20El%20M%C3%A9dano%2C%20Tenerife | South
 
-      Tenerife Latin Social | Paseo de la playa, Hotel Gran Arona, Los Cristianos | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/tenerifelatinsocial/reel/DhWM_kDBmUY/ | https://www.google.com/maps/search/?api=1&query=Hotel%20Gran%20Arona%2C%20Los%20Cristianos%2C%20Tenerife | South
+      Tenerife Latin Social | Paseo de la playa, Hotel Gran Arona, Los Cristianos | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/tenerifelatinsocial/p/Dhgpw_InudG/ | https://www.google.com/maps/search/?api=1&query=Hotel%20Gran%20Arona%2C%20Los%20Cristianos%2C%20Tenerife | South
   - dayEn: Wednesday
     dayEs: Miércoles
     eventsRaw: |-
@@ -93,6 +93,15 @@ oneOffEvents:
     stylesEs: Salsa, Bachata y Kizomba
     url: https://www.instagram.com/sbkcanary/p/Dhf3GMNNWA9/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Monta%C3%B1a%20Roja%2C%20Avenida%20Daniel%20Feo%209%2C%20Las%20Chafiras%2C%20Tenerife
+  - name: Salvajeo SBK
+    date: '2027-01-02'
+    location: Salvaje La Tejita, El Médano
+    region: South
+    address: Street Market La Tejita, C. Hernán Cortés 29
+    stylesEn: Salsa, Bachata & Kizomba
+    stylesEs: Salsa, Bachata y Kizomba
+    url: https://www.instagram.com/salvajelatejita/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Salvaje%20La%20Tejita%2C%20Street%20Market%20La%20Tejita%2C%20C.%20Hern%C3%A1n%20Cort%C3%A9s%2029%2C%20El%20M%C3%A9dano%2C%20Tenerife
   - name: Ruta Salsera
     date: '2027-01-03'
     location: Plaza de la Constitución, La Orotava
@@ -111,6 +120,15 @@ oneOffEvents:
     stylesEs: Salsa y Bachata
     url: https://www.instagram.com/leobailetenerife/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Tramps%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife
+  - name: Exotic SBK
+    date: '2027-01-09'
+    location: Bambú Lounge Bar, Santa Cruz
+    region: North
+    address: Calle Fernando Arozena Quintero 5
+    stylesEn: Salsa, Bachata & Kizomba
+    stylesEs: Salsa, Bachata y Kizomba
+    url: https://www.instagram.com/fieston_sbk_canarias/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife
   - name: Fiestón SBK
     date: '2027-01-09'
     location: Studio 54 Liceo Taoro, La Orotava
@@ -147,4 +165,4 @@ oneOffEvents:
     stylesEs: Salsa y Bachata
     url: https://www.instagram.com/guaguancoevents_tnfe/p/DhKst5hxsG8/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife
-lastModified: '2026-12-28T17:30:35.838Z'
+lastModified: '2026-12-29T09:18:21.191Z'
