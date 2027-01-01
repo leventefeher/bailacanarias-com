@@ -41,6 +41,8 @@ parties:
     eventsRaw: |-
       Rumbatón | Sala Juanito + Copas, La Laguna | Salsa, Bachata & Merengue | Salsa, Bachata y Merengue | https://www.instagram.com/p/DhTOCEKO75l/ | https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife | North
 
+      Fiesta Latina | Xanadú Restaurante, Guargacho | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/bailandojuntos_sbk_tenerife/ | https://www.google.com/maps/search/?api=1&query=Xanad%C3%BA%20Restaurante%2C%20Guargacho%2C%20Tenerife | South
+
       Fusión Latina | Montaña Roja 2, Las Chafiras | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/sbkcanary/p/Dgc3WDjNmzM/ | https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife | South
 
       Bailongos Social | Palapa Beach Club, Playa de las Américas | Salsa & Bachata | Salsa y Bachata | https://www.instagram.com/maxxsalsatenerife/ | https://www.google.com/maps/search/?api=1&query=Palapa%20Beach%20Club%2C%20Playa%20del%20Camis%C3%B3n%2C%20Playa%20de%20las%20Am%C3%A9ricas%2C%20Tenerife | South
@@ -57,33 +59,6 @@ parties:
 
       Domingo de Malecón | Bambú Lounge Bar, Santa Cruz | Salsa, Bachata & Kizomba | Salsa, Bachata y Kizomba | https://www.instagram.com/bambuloungetfe/p/Dhf_H0NjTJb/ | https://www.google.com/maps/search/?api=1&query=Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife | North
 oneOffEvents:
-  - name: Fiesta Fin de Año
-    date: '2026-12-31'
-    location: Sala Bali, Bambú Lounge Bar, Santa Cruz
-    region: North
-    address: Calle Fernando Arozena Quintero 5
-    stylesEn: Merengue, Salsa, Bachata & Kizomba
-    stylesEs: Merengue, Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/p/DgvV5MktYxJ/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Bali%2C%20Bamb%C3%BA%20Lounge%20Bar%2C%20Calle%20Fernando%20Arozena%20Quintero%205%2C%20Santa%20Cruz%2C%20Tenerife
-  - name: Fin de Año La Gran Fiesta Latina
-    date: '2026-12-31'
-    location: Montaña Roja 2, Las Chafiras
-    region: South
-    address: Avd Daniel Feo 7
-    stylesEn: Salsa, Bachata & Merengue
-    stylesEs: Salsa, Bachata y Merengue
-    url: https://www.instagram.com/sbkcanary/p/Dgc3DItN2tQ/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife
-  - name: Rumbatón Fin de Año
-    date: '2026-12-31'
-    location: Sala Juanito + Copas, La Laguna
-    region: North
-    address: Ctra. La Esperanza, km 2
-    stylesEn: Salsa, Bachata & Merengue
-    stylesEs: Salsa, Bachata y Merengue
-    url: https://www.instagram.com/salajuanitomascopas/p/DfqQ8O1juMJ/
-    mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife
   - name: Bacanal Latinos
     date: '2027-01-02'
     location: Sala Montaña Roja, Las Chafiras
@@ -93,6 +68,15 @@ oneOffEvents:
     stylesEs: Salsa, Bachata y Kizomba
     url: https://www.instagram.com/sbkcanary/p/Dhf3GMNNWA9/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Monta%C3%B1a%20Roja%2C%20Avenida%20Daniel%20Feo%209%2C%20Las%20Chafiras%2C%20Tenerife
+  - name: Latinón
+    date: '2027-01-02'
+    location: Sala Juanito + Copas, La Laguna
+    region: North
+    address: Ctra. La Esperanza, km 2
+    stylesEn: Salsa, Bachata & Merengue
+    stylesEs: Salsa, Bachata y Merengue
+    url: https://www.instagram.com/p/DhmSg1Mui-d/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=Sala%20Juanito%20%2B%20Copas%2C%20Ctra.%20La%20Esperanza%2C%20km%202%2C%20La%20Laguna%2C%20Tenerife
   - name: Salvajeo SBK
     date: '2027-01-02'
     location: Salvaje La Tejita, El Médano
@@ -100,7 +84,7 @@ oneOffEvents:
     address: Street Market La Tejita, C. Hernán Cortés 29
     stylesEn: Salsa, Bachata & Kizomba
     stylesEs: Salsa, Bachata y Kizomba
-    url: https://www.instagram.com/salvajelatejita/
+    url: https://www.instagram.com/p/DhlCZpXxgK-/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Salvaje%20La%20Tejita%2C%20Street%20Market%20La%20Tejita%2C%20C.%20Hern%C3%A1n%20Cort%C3%A9s%2029%2C%20El%20M%C3%A9dano%2C%20Tenerife
   - name: Ruta Salsera
     date: '2027-01-03'
@@ -147,6 +131,24 @@ oneOffEvents:
     stylesEs: Salsa, Bachata y Kizomba
     url: https://www.instagram.com/sbkcanary/p/Dgc3ZyNNYEN/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Las%20Chafiras%2C%20Tenerife
+  - name: Fiesta Latina
+    date: '2027-01-10'
+    location: La Pepa Food Market, Los Cristianos
+    region: South
+    address: Av. San Francisco 6
+    stylesEn: Salsa, Bachata & Kizomba
+    stylesEs: Salsa, Bachata y Kizomba
+    url: https://www.instagram.com/p/DhppR6goDR6/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=La%20Pepa%20Food%20Market%2C%20Av.%20San%20Francisco%206%2C%20Los%20Cristianos%2C%20Tenerife
+  - name: Fiesta Latina
+    date: '2027-01-13'
+    location: La Pepa Food Market, Los Cristianos
+    region: South
+    address: Av. San Francisco 6
+    stylesEn: Salsa, Bachata & Kizomba
+    stylesEs: Salsa, Bachata y Kizomba
+    url: https://www.instagram.com/p/DhppR6goDR6/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=La%20Pepa%20Food%20Market%2C%20Av.%20San%20Francisco%206%2C%20Los%20Cristianos%2C%20Tenerife
   - name: Glamour Kizomba
     date: '2027-01-16'
     location: MMDanza, Santa Cruz
@@ -165,4 +167,22 @@ oneOffEvents:
     stylesEs: Salsa y Bachata
     url: https://www.instagram.com/guaguancoevents_tnfe/p/DhKst5hxsG8/
     mapsUrl: https://www.google.com/maps/search/?api=1&query=Monta%C3%B1a%20Roja%202%2C%20Avd%20Daniel%20Feo%207%2C%20Las%20Chafiras%2C%20Tenerife
-lastModified: '2026-12-29T09:18:21.191Z'
+  - name: Fiesta Latina
+    date: '2027-01-31'
+    location: La Pepa Food Market, Los Cristianos
+    region: South
+    address: Av. San Francisco 6
+    stylesEn: Salsa, Bachata & Kizomba
+    stylesEs: Salsa, Bachata y Kizomba
+    url: https://www.instagram.com/p/DhppR6goDR6/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=La%20Pepa%20Food%20Market%2C%20Av.%20San%20Francisco%206%2C%20Los%20Cristianos%2C%20Tenerife
+  - name: Canarias One Beat
+    date: '2027-03-13'
+    location: MMDanza, Santa Cruz
+    region: North
+    address: Calle Eduardo Zamacois 15
+    stylesEn: Kizomba
+    stylesEs: Kizomba
+    url: https://www.instagram.com/chavy_kizomba/
+    mapsUrl: https://www.google.com/maps/search/?api=1&query=MMDanza%2C%20Calle%20Eduardo%20Zamacois%2015%2C%20Santa%20Cruz%2C%20Tenerife
+lastModified: '2027-01-01T15:40:00.047Z'

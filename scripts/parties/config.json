@@ -254,6 +254,12 @@
       "url": "https://www.instagram.com/kizombacanarias/",
       "addedOn": "2026-12-29",
       "note": "verified: kizomba event aggregator (bio: \"Toda la información de eventos, clases y talleres de Kizomba en Canarias\"). Grid is mostly tagged class reels and Gran Canaria flyers - filter to Tenerife events only and skip classes. First seen tagged on chavy_kizomba"
+    },
+    {
+      "handle": "glamourkizomba",
+      "url": "https://www.instagram.com/glamourkizomba/",
+      "addedOn": "2027-01-01",
+      "note": "verified: organiser of Glamour Kizomba (bio: \"Es un evento de formación, conocer amigos y disfrutar del baile\"), the kizomba event at MMDanza, Santa Cruz (next 16 Jan 2027). Grid is mostly video, so flyers carry little alt text. First seen tagged on kizombacanarias"
     }
   ],
   "discovered": [
@@ -1178,8 +1184,10 @@
       "handle": "zoukiestenerife",
       "seenOn": "zoukcanaryislands",
       "firstSeen": "2026-12-24",
-      "status": "unverified",
-      "note": "opened 2026-12-24, 2026-12-26 and 2026-12-28: new community account (42 followers) of the Tenerife zouk group; grid is class/social reels, still no dated event flyers - recheck when it posts one"
+      "status": "rejected",
+      "note": "opened 2026-12-24, 2026-12-26 and 2026-12-28: new community account (42 followers) of the Tenerife zouk group; grid is class/social reels, still no dated event flyers - recheck when it posts one",
+      "checkedOn": "2027-01-01",
+      "reason": "zouk community content account run alongside zoukcanaryislands (already a source); no event flyers of its own"
     },
     {
       "handle": "lagomerabaila_oficial",
@@ -1246,13 +1254,6 @@
       "reason": "general dance platform (heels, theatre galas, studio reels), not an SBK event organiser"
     },
     {
-      "handle": "glamourkizomba",
-      "seenOn": "kizombacanarias",
-      "firstSeen": "2026-12-29",
-      "status": "unverified",
-      "note": "likely organiser of Glamour Kizomba, already on the page for 16 Jan - check first"
-    },
-    {
       "handle": "tenerifelatinlovers",
       "seenOn": "ensalitre_",
       "firstSeen": "2026-12-29",
@@ -1289,6 +1290,35 @@
       "seenOn": "kizombacanarias",
       "firstSeen": "2026-12-29",
       "status": "unverified"
+    },
+    {
+      "handle": "dj.mayik",
+      "seenOn": "chavy_kizomba",
+      "firstSeen": "2027-01-01",
+      "status": "rejected",
+      "checkedOn": "2027-01-01",
+      "reason": "personal DJ account (bio: Deejay, Spain, bookings email); his Salvajeo SBK flyers are co-posted with chavy_kizomba and dr.love_kizombadj, already sources"
+    },
+    {
+      "handle": "sandr.asoul",
+      "seenOn": "zoukcanaryislands",
+      "firstSeen": "2027-01-01",
+      "status": "unverified",
+      "note": "zouk dance reel located in Gran Canaria - likely a personal dancer account"
+    },
+    {
+      "handle": "simonthedancer",
+      "seenOn": "glamourkizomba",
+      "firstSeen": "2027-01-01",
+      "status": "unverified",
+      "note": "reel about teaching at Glamour Kizomba - likely a dancer/instructor account"
+    },
+    {
+      "handle": "romarey_sp",
+      "seenOn": "glamourkizomba",
+      "firstSeen": "2027-01-01",
+      "status": "unverified",
+      "note": "reel about teaching at Glamour Kizomba - likely a dancer/instructor account"
     }
   ],
   "secondarySources": [

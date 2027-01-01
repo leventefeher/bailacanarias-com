@@ -1249,10 +1249,16 @@
           "weekday": "Tuesday",
           "postUrl": "https://www.instagram.com/p/DhLKkJ7Rf4v/",
           "recordedOn": "2026-12-21"
+        },
+        {
+          "eventDate": "2027-01-05",
+          "weekday": "Tuesday",
+          "postUrl": "https://www.instagram.com/stories/salvajelatejita/4064967764252270103/",
+          "recordedOn": "2027-01-01"
         }
       ],
       "declaredRecurring": true,
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2027-01-05",
       "status": "weekly",
       "weekday": "Tuesday"
     },
@@ -1265,7 +1271,7 @@
       "stylesEn": "Salsa, Bachata & Kizomba",
       "stylesEs": "Salsa, Bachata y Kizomba",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/dondebailoentenerife/",
+      "url": "https://www.instagram.com/bailandojuntos_sbk_tenerife/",
       "firstSeen": "2026-09-30",
       "sightings": [
         {
@@ -1309,11 +1315,17 @@
           "weekday": "Friday",
           "postUrl": "https://www.instagram.com/stories/dondebailoentenerife/4059267615199189048/",
           "recordedOn": "2026-12-25"
+        },
+        {
+          "eventDate": "2027-01-01",
+          "weekday": "Friday",
+          "postUrl": "https://www.instagram.com/stories/bailandojuntos_sbk_tenerife/4065023230329668680/",
+          "recordedOn": "2027-01-01"
         }
       ],
-      "lastSeen": "2026-12-25",
-      "status": "past",
-      "weekday": null
+      "lastSeen": "2027-01-01",
+      "status": "weekly",
+      "weekday": "Friday"
     },
     "embrujo|": {
       "name": "Embrujo",
@@ -1851,7 +1863,7 @@
       "stylesEn": "Salsa, Bachata & Kizomba",
       "stylesEs": "Salsa, Bachata y Kizomba",
       "mapsUrl": "",
-      "url": "https://www.instagram.com/salvajelatejita/",
+      "url": "https://www.instagram.com/p/DhlCZpXxgK-/",
       "firstSeen": "2026-10-10",
       "sightings": [
         {
@@ -2152,7 +2164,7 @@
         }
       ],
       "lastSeen": "2026-12-31",
-      "status": "upcoming",
+      "status": "past",
       "weekday": null
     },
     "bailongossocial|palapabeachclub": {
@@ -2293,7 +2305,7 @@
         }
       ],
       "lastSeen": "2026-12-31",
-      "status": "upcoming",
+      "status": "past",
       "weekday": null
     },
     "ritmo|tramps": {
@@ -2450,7 +2462,7 @@
         }
       ],
       "lastSeen": "2026-12-31",
-      "status": "upcoming",
+      "status": "past",
       "weekday": null
     },
     "djguillen|laguindachillout": {
@@ -2540,10 +2552,28 @@
           "weekday": "Sunday",
           "postUrl": "https://www.instagram.com/p/DghWkF3xSVM/",
           "recordedOn": "2026-12-24"
+        },
+        {
+          "eventDate": "2027-01-10",
+          "weekday": "Sunday",
+          "postUrl": "https://www.instagram.com/p/DhppR6goDR6/",
+          "recordedOn": "2027-01-01"
+        },
+        {
+          "eventDate": "2027-01-13",
+          "weekday": "Wednesday",
+          "postUrl": "https://www.instagram.com/p/DhppR6goDR6/",
+          "recordedOn": "2027-01-01"
+        },
+        {
+          "eventDate": "2027-01-31",
+          "weekday": "Sunday",
+          "postUrl": "https://www.instagram.com/p/DhppR6goDR6/",
+          "recordedOn": "2027-01-01"
         }
       ],
-      "lastSeen": "2026-12-27",
-      "status": "past",
+      "lastSeen": "2027-01-31",
+      "status": "upcoming",
       "weekday": null
     },
     "latinparty|salvajelatejita": {
@@ -3080,6 +3110,52 @@
         }
       ],
       "lastSeen": "2027-01-03",
+      "status": "upcoming",
+      "weekday": null
+    },
+    "latinon|salajuanitocopas": {
+      "name": "Latinón",
+      "venue": "Sala Juanito + Copas",
+      "area": "La Laguna",
+      "region": "North",
+      "address": "Ctra. La Esperanza, km 2",
+      "stylesEn": "Salsa, Bachata & Merengue",
+      "stylesEs": "Salsa, Bachata y Merengue",
+      "mapsUrl": "",
+      "url": "https://www.instagram.com/salajuanitomascopas/",
+      "firstSeen": "2027-01-01",
+      "sightings": [
+        {
+          "eventDate": "2027-01-02",
+          "weekday": "Saturday",
+          "postUrl": "https://www.instagram.com/p/DhmSg1Mui-d/",
+          "recordedOn": "2027-01-01"
+        }
+      ],
+      "lastSeen": "2027-01-02",
+      "status": "upcoming",
+      "weekday": null
+    },
+    "canariasonebeat|mmdanza": {
+      "name": "Canarias One Beat",
+      "venue": "MMDanza",
+      "area": "Santa Cruz",
+      "region": "North",
+      "address": "Calle Eduardo Zamacois 15",
+      "stylesEn": "Kizomba",
+      "stylesEs": "Kizomba",
+      "mapsUrl": "",
+      "url": "https://www.instagram.com/chavy_kizomba/",
+      "firstSeen": "2027-01-01",
+      "sightings": [
+        {
+          "eventDate": "2027-03-13",
+          "weekday": "Saturday",
+          "postUrl": "https://www.instagram.com/stories/chavy_kizomba/4065082404745091747/",
+          "recordedOn": "2027-01-01"
+        }
+      ],
+      "lastSeen": "2027-03-13",
       "status": "upcoming",
       "weekday": null
     }
